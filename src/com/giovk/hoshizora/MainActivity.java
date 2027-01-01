@@ -547,7 +547,7 @@ public class MainActivity extends Activity {
     }
     void showReleaseNotes(){
         showDialog("Note di rilascio","Hoshizora • branch c",
-        "✦ v"+appVersion()+" — 01/01/2027\n• Nasce l’app Hoshizora tutta in Java.\n• Home hub con informazioni del Discord: membri online e membri totali aggiornati da Discord, senza token dentro l’app.\n• Checklist Arcani spostata nel menu laterale, con i 179 arcani, ricerca, filtri, copie, rango, importa ed esporta.\n• Sezioni clan Warframe, eventi e giveaway, video e social.\n• App separata dalla Checklist Arcani: può convivere con la branch b sul telefono.\n• A ogni apertura Hoshizora controlla GitHub Releases: se c’è una nuova versione appare un popup che chiede se vuoi aggiornare; se sei già aggiornato non appare nulla.\n• Alla prima apertura dopo un aggiornamento, Hoshizora ti ringrazia con un popup dedicato.\n• Dopo aver scelto SÌ, AGGIORNA, Hoshizora scarica e installa da sola la nuova versione quando Android lo consente, senza chiederti di reinstallarla.\n• Versione Apple prevista più avanti.");
+        "✦ v"+appVersion()+" — 01/01/2027\n• Nasce l’app Hoshizora tutta in Java.\n• Home hub con informazioni del Discord: membri online e membri totali aggiornati da Discord, senza token dentro l’app.\n• Checklist Arcani spostata nel menu laterale, con i 179 arcani, ricerca, filtri, copie, rango, importa ed esporta.\n• Sezioni clan Warframe, eventi e giveaway, video e social.\n• App separata dalla Checklist Arcani: può convivere con la branch b sul telefono.\n• A ogni apertura Hoshizora controlla GitHub Releases: se c’è una nuova versione appare un popup che chiede se vuoi aggiornare; se sei già aggiornato non appare nulla.\n• Alla prima apertura dopo un aggiornamento, Hoshizora ti ringrazia con un popup dedicato.\n• Dopo aver scelto SÌ, AGGIORNA, Hoshizora scarica e installa da sola la nuova versione quando Android lo consente, senza chiederti di reinstallarla.\n• Nella home resta solo il Linktree per i social, senza pulsanti separati TikTok e Instagram.\n• Versione Apple prevista più avanti.");
     }
     @Override public void onBackPressed(){if(drawer!=null&&drawer.getVisibility()==View.VISIBLE){toggleDrawer(false);}else if(!currentSection.equals("home")){showSection("home");}else super.onBackPressed();}
     @Override protected void onCreate(Bundle saved){
@@ -603,9 +603,7 @@ public class MainActivity extends Activity {
         LinearLayout eventsCard=homeCard(home,"Eventi e giveaway","Il giveaway Kullervo Prime si è chiuso il 31 dicembre 2026. Il prossimo evento verrà annunciato sul Discord e sui social Hoshizora.");
         addHomeButton(eventsCard,"VEDI GLI ANNUNCI SU DISCORD",false,new View.OnClickListener(){public void onClick(View v){openUrl("https://discord.gg/buufpFS");}});
 
-        LinearLayout socialCard=homeCard(home,"Video e social","Guide, reset settimanale, farm reliquie e la serie Storia di Warframe sui canali Hoshizora.");
-        addHomeButton(socialCard,"TIKTOK  @hoshizora_community",false,new View.OnClickListener(){public void onClick(View v){openUrl("https://www.tiktok.com/@hoshizora_community");}});
-        addHomeButton(socialCard,"INSTAGRAM  @hoshizora_community",false,new View.OnClickListener(){public void onClick(View v){openUrl("https://www.instagram.com/hoshizora_community/");}});
+        LinearLayout socialCard=homeCard(home,"Video e social","Guide, reset settimanale, farm reliquie e la serie Storia di Warframe: trovi tutti i canali Hoshizora nel Linktree.");
         addHomeButton(socialCard,"LINKTREE HOSHIZORA",false,new View.OnClickListener(){public void onClick(View v){openUrl("https://linktr.ee/Hoshizora_Community");}});
 
         LinearLayout arcaniCard=homeCard(home,"Checklist Arcani","");

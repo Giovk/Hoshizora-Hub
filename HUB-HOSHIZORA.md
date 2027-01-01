@@ -10,7 +10,7 @@ La branch b diventa l'app Hoshizora: home hub informazioni del Discord, con la C
 2. **Discord** — invito, canali principali (#warframe-generale, #giveaway, #iscrizione-e-reclami-clan), come iniziare e ruoli.
 3. **Clan Warframe** — info oneste: clan Ghost, ricerche complete a parte colori dojo, aperto a novizi e veterani collaborativi; iscrizione con nickname in gioco + screenshot per verifica staff.
 4. **Eventi e giveaway** — stato attuale (giveaway Kullervo Prime chiuso il 31/12/2026, prossimo in arrivo), regole di partecipazione quando attivo: premio, come partecipare, data estrazione, soglia minima.
-5. **Video e social** — TikTok @hoshizora_community, Instagram @hoshizora_community, Linktree, serie Storia di Warframe e guide.
+5. **Video e social** — Linktree Hoshizora, serie Storia di Warframe e guide.
 6. **Checklist Arcani** — la checklist completa attuale (179 arcani, ricerca, filtri, copie/rango, importa/esporta).
 7. **App** — note di rilascio, controllo aggiornamenti GitHub, tutorial.
 

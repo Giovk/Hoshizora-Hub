@@ -16,7 +16,7 @@ App hub informazioni del Discord Hoshizora. Base di partenza: branch b attuale d
 2. Discord: invito, canali principali, come iniziare e ruoli.
 3. Clan Warframe: informazioni oneste sul clan e iscrizione con nickname in gioco + screenshot per verifica staff.
 4. Eventi e giveaway: stato attuale e regole complete quando un giveaway è attivo.
-5. Video e social: TikTok, Instagram, Linktree, serie Storia e guide.
+5. Video e social: solo Linktree, serie Storia e guide.
 6. Checklist Arcani: sezione interna completa, se Giovk conferma di mantenerla.
 7. App: note di rilascio, controllo aggiornamenti GitHub Releases, tutorial.
 
