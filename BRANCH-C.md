@@ -27,3 +27,11 @@ App hub informazioni del Discord Hoshizora. Base di partenza: branch b attuale d
 
 ## Stato
 - 2027-01-01: branch c creata copiando la base branch b, senza compilare APK e senza modificare normale o branch b. In attesa della scelta sul package.
+
+## Aggiornamento 2027-01-01
+- Decisioni applicate: package separato `com.giovk.hoshizora`, nome visibile «Hoshizora», versione iniziale `1.0.0-c`.
+- Home hub Discord con membri online/totali da invito pubblico senza token; Checklist Arcani nel menu.
+- Android tutta in Java e APK; versione Apple prevista più avanti.
+- Repository GitHub privata `Giovk/Hoshizora-Hub`, branch `branch-c`.
+- 13 file di testo caricati nel commit `10b09c1f5c2e9b552e0b0aebe42d65bc0d6b9d4d`; 11 immagini da aggiungere dopo perché il connettore usato accetta solo file di testo.
+- Repository privata: aggiornamenti da GitHub Releases da attivare solo con repository/release pubbliche.
