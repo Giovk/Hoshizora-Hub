@@ -70,7 +70,3 @@ progetto separato.
   inclusa nella repository: chiave, password, APK compilati e cartella
   `build/` sono esclusi da Git tramite `.gitignore`.
 
-## Community
-
-- Discord: https://discord.gg/buufpFS
-- Linktree: https://linktr.ee/Hoshizora_Community
