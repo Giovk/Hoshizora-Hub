@@ -1,0 +1,8 @@
+build/
+*.apk
+*.aab
+*.keystore
+*.jks
+keystore-password.txt
+local.properties
+.DS_Store

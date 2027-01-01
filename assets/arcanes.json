@@ -1,0 +1,1434 @@
+[
+ {
+  "name": "Arcane Acceleration",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Non comune",
+  "effect": "Con Colpo Critico: 30% di probabilità: +90% Cadenza di Fuoco alle Armi Primarie (Esclusi Fucili a Pompa) per 9s",
+  "source": "Duviri/Infinita: Livello 1 (Normale); Duviri/Infinita: Livello 3 (Normale); Eidolon Gantulyst"
+ },
+ {
+  "name": "Arcane Aegis",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Quando gli Scudi subiscono danni: 3% di probabilità: +30% Ricarica Scudi per 12s",
+  "source": "Veil Proxima/Erato (Schermaglia), Rotazione C; Venere/Vesper Strait (Schermaglia), Rotazione C; Descendia: Infernum 20, ricompensa triplo arcano"
+ },
+ {
+  "name": "Arcane Agility",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Non comune",
+  "effect": "Quando subisci danni: 60% di probabilità: +60% Velocità Parkour per 18s",
+  "source": "Duviri/Infinita: Livello 1 (Normale); Duviri/Infinita: Livello 3 (Normale); Eidolon Gantulyst"
+ },
+ {
+  "name": "Arcane Arachne",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Aggrappato a un muro: +150% Danno alle Armi Primarie e Secondarie per 30s",
+  "source": "Duviri/Infinita: Livello 1 (Normale); Duviri/Infinita: Livello 3 (Normale); Eidolon Hydrolyst (Cattura)"
+ },
+ {
+  "name": "Arcane Avenger",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Quando subisci danni: 21% di probabilità: +45% Probabilità Critica per 12s",
+  "source": "Duviri/Infinita: Livello 1 (Normale); Duviri/Infinita: Livello 3 (Normale); Eidolon Hydrolyst (Cattura)"
+ },
+ {
+  "name": "Arcane Awakening",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Non comune",
+  "effect": "Ricaricando: 60% di probabilità: +150% Danno alle Pistole per 24s",
+  "source": "Duviri/Infinita: Livello 1 (Normale); Duviri/Infinita: Livello 3 (Normale); Eidolon Gantulyst (Cattura)"
+ },
+ {
+  "name": "Arcane Barricade",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Tau",
+  "effect": "70% riduzione danni con arma Exalted attiva, ignorando altre fonti, a rango massimo.",
+  "source": "Fratelli Hokra, Steel Path Tau (1 casuale su 5 + 2 Essenze d’Acciaio)"
+ },
+ {
+  "name": "Arcane Barrier",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Leggendario",
+  "effect": "Quando gli Scudi subiscono danni: 6% di probabilità di ripristinare subito tutti gli Scudi 6s tempo di ricarica",
+  "source": "Veil Proxima/Erato (Schermaglia), Rotazione C; Eidolon Hydrolyst (Cattura)"
+ },
+ {
+  "name": "Arcane Battery",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Guadagna 0.30 massima Energia per Armatura point, fino a 1000 Energia.",
+  "source": "Sorella di Parvos (Ascensione, Steel Path); Sorella di Parvos (Ascensione)"
+ },
+ {
+  "name": "Arcane Bellicose",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Guadagna 6% Potenza Abilità per ogni 250 Max Curath fino a 72%.",
+  "source": "H-09 Apex; H-09 Efervon Tank; Höllvania/Taglia Antivirus (Cache)"
+ },
+ {
+  "name": "Arcane Blade Charger",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Con uccisione con Arma Primaria: 30% di probabilità: +300% Danno Corpo a Corpo per 12s",
+  "source": "Arbitrati, Rotazione B; Arbitrati, Rotazione C"
+ },
+ {
+  "name": "Arcane Blessing",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Raccogliendo Salute: +24 Max Curath. Accumuli fino a 50x.",
+  "source": "Lua/Circulus (Sopravvivenza), Rotazione C"
+ },
+ {
+  "name": "Arcane Bodyguard",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Con 6 uccisioni corpo a corpo entro 30s: Cura il Compagno di 900",
+  "source": "Arbitrati, Rotazione A; Arbitrati, Rotazione B"
+ },
+ {
+  "name": "Arcane Camisado",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Gli attacchi dei servitori evocati aumentano la Potenza Abilità del 6%, fino al 60%, per la prossima abilità lanciata. Gli evocati guadagnano +20% Velocità di Movimento.",
+  "source": "H-09 Apex; H-09 Efervon Tank; Höllvania/Taglia Antivirus (Cache)"
+ },
+ {
+  "name": "Arcane Circumvent",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Rotola attraverso i nemici per rubare il 50% delle loro difese. L'Armatura rubata dura 15s.",
+  "source": "Descendia: Infernum 20, ricompensa triplo arcano (Steel Path); Descendia: Infernum 6 e 13, ricompensa arcano (Steel Path)"
+ },
+ {
+  "name": "Arcane Concentration",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Lanciando un'abilità: +60% Durata Abilità per 3s",
+  "source": "Descendia: Infernum 20, ricompensa triplo arcano (Steel Path); Descendia: Infernum 6 e 13, ricompensa arcano (Steel Path)"
+ },
+ {
+  "name": "Arcane Consequence",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Comune",
+  "effect": "Con colpo alla testa: +60% Velocità Parkour per 18s",
+  "source": "Duviri/Infinita: Livello 1 (Normale); Duviri/Infinita: Livello 3 (Normale); Plutone/Khufu Envoy (Schermaglia), Rotazione C"
+ },
+ {
+  "name": "Arcane Crepuscular",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Da invisibile, guadagna +30% Potenza Abilità e +3x Final Danno Critico.",
+  "source": "H-09 Apex; H-09 Efervon Tank; Höllvania/Taglia Antivirus (Cache)"
+ },
+ {
+  "name": "Arcane Deflection",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Non comune",
+  "effect": "+102% di probabilità di resist a Taglio .",
+  "source": "Duviri/Infinita: Livello 1 (Normale); Duviri/Infinita: Livello 3 (Normale); Descendia: Infernum 20, ricompensa triplo arcano"
+ },
+ {
+  "name": "Arcane Double Back",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Guadagna +25% danno resistance per 4s per Schivata, Doppio Salto e Bullet Jump. Accumuli fino a 3x.",
+  "source": "Marte/Tyana Pass (Difesa), Rotazione C"
+ },
+ {
+  "name": "Arcane Energize",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Leggendario",
+  "effect": "Raccogliendo Energia: 60% di probabilità di replenish 150 Energia a te e agli alleati entro 15m 15s tempo di ricarica",
+  "source": "Veil Proxima/Erato (Schermaglia), Rotazione C; Eidolon Hydrolyst (Cattura)"
+ },
+ {
+  "name": "Arcane Eruption",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Non comune",
+  "effect": "Raccogliendo Energia: 100% di probabilità di atterrare i nemici vicini",
+  "source": "Duviri/Infinita: Livello 1 (Normale); Duviri/Infinita: Livello 3 (Normale); Eidolon Gantulyst"
+ },
+ {
+  "name": "Arcane Escapist",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Leggendario",
+  "effect": "Con uccisione Mercy: Guadagna un accumulo di Escapist, fino a 9x. Subendo danno fatale, consuma 3 accumuli per evitare la morte e diventare invulnerabile per 12s.",
+  "source": "Archimedea Temporale, ricompense Leggendarie; Archimedea Temporale, ricompense Oro; Archimedea Temporale, ricompense Argento"
+ },
+ {
+  "name": "Arcane Excision",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Tau",
+  "effect": "+12% rigenerazione salute per 6s a rango massimo.",
+  "source": "Ricompense Perita o Catulast (Reputazione Cleaving Glaive)"
+ },
+ {
+  "name": "Arcane Expertise",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "100% di Potenza Abilità modifiers are also applied a Scudi Massimi.",
+  "source": "Descendia: Infernum 20, ricompensa triplo arcano (Steel Path); Descendia: Infernum 6 e 13, ricompensa arcano (Steel Path)"
+ },
+ {
+  "name": "Arcane Fury",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Con Colpo Critico: 60% di probabilità: +180% Danno Corpo a Corpo in Armi Corpo a Corpo per 18s",
+  "source": "Duviri/Infinita: Livello 1 (Normale); Duviri/Infinita: Livello 3 (Normale); Eidolon Hydrolyst (Cattura)"
+ },
+ {
+  "name": "Arcane Glacier",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Tau",
+  "effect": "+60% danno abilità per 7s con stato Ghiaccio, a rango massimo.",
+  "source": "Ricompense Perita o Catulast (Reputazione Cleaving Glaive)"
+ },
+ {
+  "name": "Arcane Grace",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Leggendario",
+  "effect": "Quando la Salute subisce danni: 9% di probabilità: +6% Curath Regeneration/s per 9s",
+  "source": "Veil Proxima/Erato (Schermaglia), Rotazione C; Eidolon Hydrolyst (Cattura)"
+ },
+ {
+  "name": "Arcane Guardian",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Non comune",
+  "effect": "Quando subisci danni: 15% di probabilità: +900 Armatura per 20s",
+  "source": "Eidolon Gantulyst (Cattura); Eidolon Gantulyst; Descendia: Infernum 20, ricompensa triplo arcano"
+ },
+ {
+  "name": "Arcane Healing",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Non comune",
+  "effect": "+102% di probabilità di resist a Radiazione .",
+  "source": "Duviri/Infinita: Livello 1 (Normale); Duviri/Infinita: Livello 3 (Normale); Descendia: Infernum 20, ricompensa triplo arcano"
+ },
+ {
+  "name": "Arcane Hot Shot",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Leggendario",
+  "effect": "Guadagna 6% arma Probabilità Critica per 10s, usando abilità per infliggere Fuoco ai nemici. Massimo 50x accumuli.",
+  "source": "Archimedea Temporale, ricompense Leggendarie; Archimedea Temporale, ricompense Oro; Archimedea Temporale, ricompense Argento"
+ },
+ {
+  "name": "Arcane Ice",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Comune",
+  "effect": "+102% di probabilità di resist a Fuoco .",
+  "source": "Duviri/Infinita: Livello 1 (Normale); Duviri/Infinita: Livello 3 (Normale); Plutone/Khufu Envoy (Schermaglia), Rotazione C"
+ },
+ {
+  "name": "Arcane Ice Storm",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Quando un nemico viene congelato: Guadagna +2% Potenza Abilità e +2% Durata Abilità per 15s. Accumuli fino a 20x.",
+  "source": "Sorella di Parvos (Ascensione, Steel Path); Sorella di Parvos (Ascensione)"
+ },
+ {
+  "name": "Arcane Impetus",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Unique Statos from Abilities grant +6% Potenza Abilità e +3% Efficienza Abilità per 20s.",
+  "source": "H-09 Apex; H-09 Efervon Tank; Höllvania/Taglia Antivirus (Cache)"
+ },
+ {
+  "name": "Arcane Intention",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Non comune",
+  "effect": "Guadagna +250 Max Curath per abilità canalizzata attiva.",
+  "source": "Duviri, Portale Statico Undercroft (Steel Path); Duviri/Infinita: Livello 1 (Difficile); Duviri/Infinita: Livello 3 (Difficile)"
+ },
+ {
+  "name": "Arcane Investment",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Tau",
+  "effect": "+12 energia massima per sfera, fino a +600, a rango massimo.",
+  "source": "Fratelli Hokra, Steel Path Tau (1 casuale su 5 + 2 Essenze d’Acciaio)"
+ },
+ {
+  "name": "Arcane Momentum",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Comune",
+  "effect": "Con Colpo Critico: 60% di probabilità: +150% Velocità di Ricarica a Fucili di Precisione per 12s",
+  "source": "Duviri/Infinita: Livello 1 (Normale); Duviri/Infinita: Livello 3 (Normale); Plutone/Khufu Envoy (Schermaglia), Rotazione C"
+ },
+ {
+  "name": "Arcane Nullifier",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Comune",
+  "effect": "+102% di probabilità di resist a Magnetico .",
+  "source": "Duviri/Infinita: Livello 1 (Normale); Duviri/Infinita: Livello 3 (Normale); Plutone/Khufu Envoy (Schermaglia), Rotazione C"
+ },
+ {
+  "name": "Arcane Persistence",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Rimuove tutti gli Scudi. Se l'Armatura è sopra 700: non puoi subire più di 500 Danni/s. Stato Magneticoo ed effetti che annullano le abilità disattivano questa protezione.",
+  "source": "Descendia: Infernum 20, ricompensa triplo arcano (Steel Path); Descendia: Infernum 6 e 13, ricompensa arcano (Steel Path)"
+ },
+ {
+  "name": "Arcane Phantasm",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Non comune",
+  "effect": "Parando: 45% di probabilità: +60% Velocità per 18s",
+  "source": "Duviri/Infinita: Livello 1 (Normale); Duviri/Infinita: Livello 3 (Normale); Eidolon Gantulyst"
+ },
+ {
+  "name": "Arcane Pistoleer",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Con uccisione con Pistolaa su punto debole: 60% di probabilità di Munizioni Infinite per 12s",
+  "source": "Arbitrati, Rotazione A; Arbitrati, Rotazione C"
+ },
+ {
+  "name": "Arcane Power Ramp",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Lanciando un'abilità: La prossima abilità lanciata guadagnas +9% Potenza Abilità, accumuli fino a 4x. Si azzera rilanciando consecutivamente la stessa abilità.",
+  "source": "Duviri, Portale Statico Undercroft (Steel Path); Duviri/Infinita: Livello 1 (Difficile); Duviri/Infinita: Livello 3 (Difficile)"
+ },
+ {
+  "name": "Arcane Precision",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Colpendo un punto debole: +300% Danno per 18s on Arma Secondaria",
+  "source": "Duviri/Infinita: Livello 1 (Normale); Duviri/Infinita: Livello 3 (Normale); Veil Proxima/Erato (Schermaglia), Rotazione C"
+ },
+ {
+  "name": "Arcane Primary Charger",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Con uccisione corpo a corpo: 30% di probabilità: +300% Arma Primaria Danno per 12s",
+  "source": "Arbitrati, Rotazione B; Arbitrati, Rotazione C"
+ },
+ {
+  "name": "Arcane Pulse",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Raccogliendo Salute: 60% di probabilità di restore 500 Curath agli alleati entro 25m 15s tempo di ricarica",
+  "source": "Duviri/Infinita: Livello 1 (Normale); Duviri/Infinita: Livello 3 (Normale); Veil Proxima/Erato (Schermaglia), Rotazione C"
+ },
+ {
+  "name": "Arcane Rage",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Con colpo alla testa: 15% di probabilità: +180% Danno alle Armi Primarie per 24s",
+  "source": "Duviri/Infinita: Livello 1 (Normale); Duviri/Infinita: Livello 3 (Normale); Eidolon Hydrolyst (Cattura)"
+ },
+ {
+  "name": "Arcane Rapport",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Tau",
+  "effect": "Arma del compagno +300% per 5s a rango massimo.",
+  "source": "Ricompense Perita o Catulast (Reputazione Cleaving Glaive)"
+ },
+ {
+  "name": "Arcane Reaper",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Leggendario",
+  "effect": "Con uccisione corpo a corpo: +24 Curath Regen/s e +660 Armatura per 10s.",
+  "source": "Duviri, Portale Statico Undercroft (Steel Path); Duviri/Infinita: Livello 2 (Difficile); Duviri/Infinita: Livello 8 (Difficile)"
+ },
+ {
+  "name": "Arcane Resistance",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Non comune",
+  "effect": "+102% di probabilità di resist a Tossina .",
+  "source": "Duviri/Infinita: Livello 1 (Normale); Duviri/Infinita: Livello 3 (Normale); Descendia: Infernum 20, ricompensa triplo arcano"
+ },
+ {
+  "name": "Arcane Rise",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Ricaricando: 60% di probabilità: +150% Danno alle Armi Primarie per 24s",
+  "source": "Lua/Circulus (Sopravvivenza), Rotazione B"
+ },
+ {
+  "name": "Arcane Sculptor",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Creando un oggetto con le abilità: i lanci hanno 175% Efficienza Abilità per 12s.",
+  "source": "Urano/Scoria's Angel (Schermaglia); Urano/The Kuva Wytch (Schermaglia)"
+ },
+ {
+  "name": "Arcane Steadfast",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Lanciando un'abilità: 20% probabilità che le prossime tre abilità non costino Energia.",
+  "source": "Marte/Tyana Pass (Difesa), Rotazione C"
+ },
+ {
+  "name": "Arcane Strike",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Non comune",
+  "effect": "Colpendo: 15% di probabilità: +60% Velocità d'Attacco a Armi Corpo a Corpo per 18s",
+  "source": "Duviri/Infinita: Livello 1 (Normale); Duviri/Infinita: Livello 3 (Normale); Eidolon Gantulyst (Cattura)"
+ },
+ {
+  "name": "Arcane Tanker",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Equipaggiando l'Archgun: +1,200 Armatura per 60s",
+  "source": "Arbitrati, Rotazione A; Arbitrati, Rotazione C"
+ },
+ {
+  "name": "Arcane Tempo",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Comune",
+  "effect": "Con Colpo Critico: 15% di probabilità: +90% Cadenza di Fuoco a Fucili a Pompa per 12s",
+  "source": "Duviri/Infinita: Livello 1 (Normale); Duviri/Infinita: Livello 3 (Normale); Plutone/Khufu Envoy (Schermaglia), Rotazione C"
+ },
+ {
+  "name": "Arcane Thermodynamic",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Tau",
+  "effect": "+24% Ghiaccio/Fuoco, 10 accumulo, 20s, a rango massimo.",
+  "source": "Fratelli Hokra, Steel Path Tau (1 casuale su 5 + 2 Essenze d’Acciaio)"
+ },
+ {
+  "name": "Arcane Transposition",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Tau",
+  "effect": "Scambio di posizione con il nemico colpito da Vuoto Sling (valori massimi da patch notes Tau).",
+  "source": "Ricompense Fornax (Tau)"
+ },
+ {
+  "name": "Arcane Trickery",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Non comune",
+  "effect": "Con uccisione con Finisher: 15% di probabilità di become invisible per 30s",
+  "source": "Duviri/Infinita: Livello 1 (Normale); Duviri/Infinita: Livello 3 (Normale); Eidolon Hydrolyst (Cattura)"
+ },
+ {
+  "name": "Arcane Truculence",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "When guadagnaing 3,000 or more Overguard threshold, release a 30m Radial Attack that applies max Virale.",
+  "source": "H-09 Apex; H-09 Efervon Tank; Höllvania/Taglia Antivirus (Cache)"
+ },
+ {
+  "name": "Arcane Ultimatum",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Con uccisione con Finisher: +1,200 Armatura per 45s",
+  "source": "Duviri/Infinita: Livello 1 (Normale); Duviri/Infinita: Livello 3 (Normale); Veil Proxima/Erato (Schermaglia), Rotazione C"
+ },
+ {
+  "name": "Arcane Universal Fallout",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Leggendario",
+  "effect": "Ogni Radiazione Stato inflicted ai nemici by Abilities gives a 6% di probabilità di drop a Universal Orb on nemico death.",
+  "source": "Archimedea Temporale, ricompense Leggendarie; Archimedea Temporale, ricompense Oro; Archimedea Temporale, ricompense Argento"
+ },
+ {
+  "name": "Arcane Velocity",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Non comune",
+  "effect": "Con Colpo Critico: 90% di probabilità: +120% Cadenza di Fuoco a Pistole per 9s",
+  "source": "Duviri/Infinita: Livello 1 (Normale); Duviri/Infinita: Livello 3 (Normale); Eidolon Hydrolyst (Cattura)"
+ },
+ {
+  "name": "Arcane Victory",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Non comune",
+  "effect": "Con uccisione con colpo alla testa: 75% di probabilità: +3% Curath Regeneration/s per 9s",
+  "source": "Duviri/Infinita: Livello 1 (Normale); Duviri/Infinita: Livello 3 (Normale); Descendia: Infernum 20, ricompensa triplo arcano"
+ },
+ {
+  "name": "Arcane Warmth",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Comune",
+  "effect": "+102% di probabilità di resist a Ghiaccio .",
+  "source": "Duviri/Infinita: Livello 1 (Normale); Duviri/Infinita: Livello 3 (Normale); Plutone/Khufu Envoy (Schermaglia), Rotazione C"
+ },
+ {
+  "name": "Molt Augmented",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Con un'uccisione: +0.24% Potenza Abilità. Accumuli fino a 250x.",
+  "source": "Thrax Centurion; Thrax Legatus; Angelo del Vuoto Vorace"
+ },
+ {
+  "name": "Molt Efficiency",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Con Scudi attivi: Guadagna 6% Durata Abilità al secondo, fino a un massimo di 36%",
+  "source": "Thrax Centurion; Thrax Legatus; Angelo del Vuoto Vorace"
+ },
+ {
+  "name": "Molt Reconstruct",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Cura yourself e alleati entro Affinity Range 6 Curath per ogni Energia point spent on initial casting cost di abilities.",
+  "source": "Thrax Centurion; Thrax Legatus; Angelo del Vuoto Vorace"
+ },
+ {
+  "name": "Molt Vigor",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Con abilità Operatore: 45% Potenza Abilità on prossima abilità Warframe lanciata",
+  "source": "Thrax Centurion; Thrax Legatus; Angelo del Vuoto Vorace"
+ },
+ {
+  "name": "Theorem Contagion",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Restando in una zona creata da un Arcano Residuale, si crea un globo che orbita intorno al giocatore ogni 2s. I globi colpiscono il nemico più vicino entro 15m infliggendo 150 danni e aumentando del 200% per 6s la sua vulnerabilità al tipo di danno del globo. I globi restano per 30s dopo aver lasciato la zona.",
+  "source": "Deimos/Deriva Cambion (Livello 30 - 40 Caveau di Isolamento Arcana), Rotazione A; Deimos/Deriva Cambion (Livello 30 - 40 Caveau di Isolamento Arcana), Rotazione B; Deimos/Deriva Cambion (Livello 30 - 40 Caveau di Isolamento Arcana), Rotazione C"
+ },
+ {
+  "name": "Theorem Demulcent",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Restando in una zona creata da un Arcano Residuale, il danno delle armi aumenta del 12%/s fino a 15 accumuli. L'effetto resta per 20s dopo aver lasciato la zona.",
+  "source": "Deimos/Deriva Cambion (Livello 30 - 40 Caveau di Isolamento Arcana), Rotazione C; Deimos/Deriva Cambion (Livello 30 - 40 Caveau di Isolamento), Rotazione C; Deimos/Deriva Cambion (Livello 40 - 50 Caveau di Isolamento Arcana), Rotazione C"
+ },
+ {
+  "name": "Theorem Infection",
+  "cat": "Warframe",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Restando in una zona creata da un Arcano Residuale, il danno di compagni e alleati evocati entro 90m aumenta del 24%/s fino a 15 accumuli. L'effetto resta per 20s dopo aver lasciato la zona.",
+  "source": "Deimos/Deriva Cambion (Livello 30 - 40 Caveau di Isolamento Arcana), Rotazione C; Deimos/Deriva Cambion (Livello 30 - 40 Caveau di Isolamento), Rotazione C; Deimos/Deriva Cambion (Livello 40 - 50 Caveau di Isolamento Arcana), Rotazione C"
+ },
+ {
+  "name": "Fractalized Reset",
+  "cat": "Primarie",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Lanciando un'abilità: +240% Velocità di Ricarica per 5s",
+  "source": "Thrax Centurion; Thrax Legatus; Angelo del Vuoto Vorace"
+ },
+ {
+  "name": "Longbow Sharpshot",
+  "cat": "Primarie",
+  "max": 5,
+  "rarity": "Leggendario",
+  "effect": "Colpendo un punto debole: Guadagna +300% danno al tuo prossimo colpo.",
+  "source": "Duviri, Portale Statico Undercroft (Steel Path); Duviri/Infinita: Livello 2 (Difficile); Duviri/Infinita: Livello 8 (Difficile)"
+ },
+ {
+  "name": "Primary Blight",
+  "cat": "Primarie",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Con Stato Tossina: +3.6% Danno Critico e +1.8% Proiettili Multipli per 12s. Accumuli fino a 40x.",
+  "source": "Nokko: Ristrutturazione Aziendale (Steel Path), Rotazione C; Nokko: ricompense Liberazione Creature (Steel Path), Rotazione C; Nokko: ricompense Diserba i Giardini (Steel Path), Rotazione C"
+ },
+ {
+  "name": "Primary Bulwark",
+  "cat": "Primarie",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Guadagna +1% danno per ogni unit di armor past 1,000, fino a a max di +500%.",
+  "source": "Descendia: Infernum 20, ricompensa triplo arcano (Steel Path); Descendia: Infernum 6 e 13, ricompensa arcano (Steel Path)"
+ },
+ {
+  "name": "Primary Compression",
+  "cat": "Primarie",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Mirando: x0.2 raggio esplosione, +100% danno e +5.5% efficienza munizioni per ogni 1m raggio perso.",
+  "source": "Urano/Scoria's Angel (Schermaglia); Urano/The Kuva Wytch (Schermaglia)"
+ },
+ {
+  "name": "Primary Crux",
+  "cat": "Primarie",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Colpendo un punto debole: Guadagna +30% Probabilità Stato e +6% Efficienza Munizioni per 10s. Accumuli fino a 10x.",
+  "source": "H-09 Apex; H-09 Efervon Tank; Höllvania/Taglia Antivirus (Cache)"
+ },
+ {
+  "name": "Primary Darkshot",
+  "cat": "Primarie",
+  "max": 5,
+  "rarity": "Tau",
+  "effect": "+300% probabilità critica per 24s a rango massimo.",
+  "source": "Ricompense Perita o Catulast (Reputazione Cleaving Glaive)"
+ },
+ {
+  "name": "Primary Deadhead",
+  "cat": "Primarie",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Con uccisione su punto debole: +120% Danno per 24s. Accumuli fino a 3x. +30% a Moltiplicatore Colpo alla Testa -50% Rinculo Arma +30% a Moltiplicatore Colpo alla Testa -50% Rinculo Arma",
+  "source": "Angst (Livello 0 - 100); Malice (Livello 0 - 100); Mania (Livello 0 - 100)"
+ },
+ {
+  "name": "Primary Debilitate",
+  "cat": "Primarie",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Se un nemico ha 10 accumuli di uno Stato combinato, applicare di nuovo lo stesso Stato ha il 100% di probabilità di applicare uno degli Stati base che lo compongono.",
+  "source": "Descendia: Infernum 20, ricompensa triplo arcano (Steel Path); Descendia: Infernum 6 e 13, ricompensa arcano (Steel Path)"
+ },
+ {
+  "name": "Primary Dexterity",
+  "cat": "Primarie",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Con uccisione corpo a corpo: +60% Danno per 20s. Accumuli fino a 6x. +7.5s Durata Combo +7.5s Durata Combo",
+  "source": "Angst (Livello 0 - 100); Malice (Livello 0 - 100); Mania (Livello 0 - 100)"
+ },
+ {
+  "name": "Primary Exhilarate",
+  "cat": "Primarie",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Con l'arma Impatto Stato: +1.2 Rigenerazione Energia/s per 10s. Accumuli fino a 3x.",
+  "source": "Duviri, Portale Statico Undercroft (Steel Path); Duviri/Infinita: Livello 1 (Difficile); Duviri/Infinita: Livello 3 (Difficile)"
+ },
+ {
+  "name": "Primary Frostbite",
+  "cat": "Primarie",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Con Stato Ghiaccio: +3% Danno Critico e +2.25% Proiettili Multipli per 12s. Accumuli fino a 40x.",
+  "source": "Nokko: Ristrutturazione Aziendale (Steel Path), Rotazione C; Nokko: ricompense Liberazione Creature (Steel Path), Rotazione C; Nokko: ricompense Diserba i Giardini (Steel Path), Rotazione C"
+ },
+ {
+  "name": "Primary Merciless",
+  "cat": "Primarie",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Con un'uccisione: +30% Danno per 4s. Accumuli fino a 12x. +30% Velocità di Ricarica +30% Velocità di Ricarica",
+  "source": "Angst (Livello 0 - 100); Malice (Livello 0 - 100); Mania (Livello 0 - 100)"
+ },
+ {
+  "name": "Primary Obstruct",
+  "cat": "Primarie",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Con l'arma Magnetico Stato: Enemy armi jam entro 15m di bersaglio. Tempo di ricarica 10s.",
+  "source": "Duviri, Portale Statico Undercroft (Steel Path); Duviri/Infinita: Livello 1 (Difficile); Duviri/Infinita: Livello 3 (Difficile)"
+ },
+ {
+  "name": "Primary Overcharge",
+  "cat": "Primarie",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Con Energia almeno al 90%: Guadagna 35% di Energia Massima as Proiettili Multipli, capped at 350%.",
+  "source": "Descendia: Infernum 20, ricompensa triplo arcano (Steel Path); Descendia: Infernum 6 e 13, ricompensa arcano (Steel Path)"
+ },
+ {
+  "name": "Primary Plated Round",
+  "cat": "Primarie",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Ricaricando: Infligge danno aumentato per proiettile caricato in base alla dimensione massima del caricatore. Dura 10s.",
+  "source": "Marte/Tyana Pass (Difesa), Rotazione B"
+ },
+ {
+  "name": "Shotgun Chipflip",
+  "cat": "Primarie",
+  "max": 5,
+  "rarity": "Tau",
+  "effect": "Arcano fucile a pompa di Fornax: i pellet aggiuntivi contano per l’effetto (dettaglio nel video Hoshizora).",
+  "source": "Ricompense Fornax (Tau)"
+ },
+ {
+  "name": "Shotgun Vendetta",
+  "cat": "Primarie",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Con uccisione con fucile a pompa entro 5m dal bersaglio: +180% Proiettili Multipli e +75% Velocità di Ricarica per 15s.",
+  "source": "Duviri, Portale Statico Undercroft (Steel Path); Duviri/Infinita: Livello 1 (Difficile); Duviri/Infinita: Livello 3 (Difficile)"
+ },
+ {
+  "name": "Akimbo Slip Shot",
+  "cat": "Secondarie",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Scivolando o planando mirando: Guadagna 65% efficienza munizioni con le Pistole Doppie.",
+  "source": "Duviri, Portale Statico Undercroft (Steel Path); Duviri/Infinita: Livello 1 (Difficile); Duviri/Infinita: Livello 3 (Difficile)"
+ },
+ {
+  "name": "Cascadia Accuracy",
+  "cat": "Secondarie",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Rotolando: +300% Probabilità Critica on Weak Point Hits per 4s",
+  "source": "Thrax Centurion; Thrax Legatus; Angelo del Vuoto Vorace"
+ },
+ {
+  "name": "Cascadia Empowered",
+  "cat": "Secondarie",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Con uno Stato: Infligge +750 Danno matching Danno Type di Stato",
+  "source": "Thrax Centurion; Thrax Legatus; Angelo del Vuoto Vorace"
+ },
+ {
+  "name": "Cascadia Flare",
+  "cat": "Secondarie",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Con Stato Fuoco: +12% Danno per 10s. Accumuli fino a 480%.",
+  "source": "Thrax Centurion; Thrax Legatus; Angelo del Vuoto Vorace"
+ },
+ {
+  "name": "Cascadia Overcharge",
+  "cat": "Secondarie",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Con Overshield attivi: +300% Probabilità Critica",
+  "source": "Thrax Centurion; Thrax Legatus; Angelo del Vuoto Vorace"
+ },
+ {
+  "name": "Conjunction Voltage",
+  "cat": "Secondarie",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Con Stato Elettricità: +1.5% Velocità di Ricarica e +3% Proiettili Multipli per 12s. Accumuli fino a 40x.",
+  "source": "Nokko: Ristrutturazione Aziendale (Steel Path), Rotazione C; Nokko: ricompense Liberazione Creature (Steel Path), Rotazione C; Nokko: ricompense Diserba i Giardini (Steel Path), Rotazione C"
+ },
+ {
+  "name": "Secondary Cryogenic",
+  "cat": "Secondarie",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Con Perforazione: applica 3 accumuli di Ghiaccio ai bersagli entro 15m.",
+  "source": "Urano/Scoria's Angel (Schermaglia); Urano/The Kuva Wytch (Schermaglia)"
+ },
+ {
+  "name": "Secondary Dauntless",
+  "cat": "Secondarie",
+  "max": 5,
+  "rarity": "Tau",
+  "effect": "Arcano secondaria di Fornax: vedi patch notes Tau per i valori a rango massimo.",
+  "source": "Ricompense Fornax (Tau)"
+ },
+ {
+  "name": "Secondary Deadhead",
+  "cat": "Secondarie",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Con uccisione su punto debole: +120% Danno per 24s. Accumuli fino a 3x. +30% a Moltiplicatore Colpo alla Testa -50% Rinculo Arma +30% a Moltiplicatore Colpo alla Testa -50% Rinculo Arma",
+  "source": "Angst (Livello 0 - 100); Malice (Livello 0 - 100); Mania (Livello 0 - 100)"
+ },
+ {
+  "name": "Secondary Dexterity",
+  "cat": "Secondarie",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Con uccisione corpo a corpo: +60% Danno per 20s. Accumuli fino a 6x. +7.5s Durata Combo +7.5s Durata Combo",
+  "source": "Angst (Livello 0 - 100); Malice (Livello 0 - 100); Mania (Livello 0 - 100)"
+ },
+ {
+  "name": "Secondary Encumber",
+  "cat": "Secondarie",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Con uno Stato: +24% di probabilità di attivare un secondo Stato casuale.",
+  "source": "Nokko: Ristrutturazione Aziendale (Steel Path), Rotazione C; Nokko: ricompense Liberazione Creature (Steel Path), Rotazione C; Nokko: ricompense Diserba i Giardini (Steel Path), Rotazione C"
+ },
+ {
+  "name": "Secondary Enervate",
+  "cat": "Secondarie",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Colpendo: Aumenta Probabilità Critica del 10%. Si azzera dopo 6 Colpi Critici Grandi.",
+  "source": "H-09 Apex; H-09 Efervon Tank; Höllvania/Taglia Antivirus (Cache)"
+ },
+ {
+  "name": "Secondary Fortifier",
+  "cat": "Secondarie",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Guadagna 1 Overguard per ogni 100 Danno inflitti a an nemico's Overguard. Infligge x8 extra Danno in Overguard. Infligge x8 extra Danno in Overguard.",
+  "source": "Nokko: Ristrutturazione Aziendale (Steel Path), Rotazione C; Nokko: ricompense Liberazione Creature (Steel Path), Rotazione C; Nokko: ricompense Diserba i Giardini (Steel Path), Rotazione C"
+ },
+ {
+  "name": "Secondary Irradiate",
+  "cat": "Secondarie",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Colpendo nemici affetti da 10 accumuli di Radiazione: infligge il 180% del danno del colpo ai nemici entro 7m.",
+  "source": "Descendia: Infernum 20, ricompensa triplo arcano (Steel Path); Descendia: Infernum 6 e 13, ricompensa arcano (Steel Path)"
+ },
+ {
+  "name": "Secondary Kinship",
+  "cat": "Secondarie",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Potenziando Warframe alleati: +20% Probabilità Critica per potenziamento",
+  "source": "Marte/Tyana Pass (Difesa), Rotazione B"
+ },
+ {
+  "name": "Secondary Merciless",
+  "cat": "Secondarie",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Con un'uccisione: +30% Danno per 4s. Accumuli fino a 12x. +30% Velocità di Ricarica +30% Velocità di Ricarica",
+  "source": "Angst (Livello 0 - 100); Malice (Livello 0 - 100); Mania (Livello 0 - 100)"
+ },
+ {
+  "name": "Secondary Outburst",
+  "cat": "Secondarie",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Cambiando in Arma Secondaria, consuma tutti i moltiplicatori Combo per aumentare Probabilità Critica e Danno Critico della Secondaria del 20% per Combo consumata, per 30s.",
+  "source": "Duviri, Portale Statico Undercroft (Steel Path); Duviri/Infinita: Livello 1 (Difficile); Duviri/Infinita: Livello 3 (Difficile)"
+ },
+ {
+  "name": "Secondary Shiver",
+  "cat": "Secondarie",
+  "max": 5,
+  "rarity": "Leggendario",
+  "effect": "I nemici subiscono +45% danno per accumulo di Stato Ghiaccio",
+  "source": "Duviri, Portale Statico Undercroft (Steel Path); Duviri/Infinita: Livello 2 (Difficile); Duviri/Infinita: Livello 8 (Difficile)"
+ },
+ {
+  "name": "Secondary Surge",
+  "cat": "Secondarie",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Lanciando un'abilità: Next shot guadagnas a Danno Multiplier per ogni 200 current Energia, fino a x8.",
+  "source": "Sorella di Parvos (Ascensione, Steel Path); Sorella di Parvos (Ascensione)"
+ },
+ {
+  "name": "Secondary Targe",
+  "cat": "Secondarie",
+  "max": 5,
+  "rarity": "Tau",
+  "effect": "Finestra 3s: uccisione punto debole ripristina 48% scudi massimi, a rango massimo.",
+  "source": "Fratelli Hokra, Steel Path Tau (1 casuale su 5 + 2 Essenze d’Acciaio)"
+ },
+ {
+  "name": "Melee Afflictions",
+  "cat": "Melee",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "I nemici affetti da Stati guadagnano 6 accumuli aggiuntivi quando vengono atterrati o scagliati da attacchi corpo a corpo.",
+  "source": "Sorella di Parvos (Ascensione, Steel Path); Sorella di Parvos (Ascensione)"
+ },
+ {
+  "name": "Melee Animosity",
+  "cat": "Melee",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Colpendo corpo a corpo: Guadagna 42% Probabilità Critica al tuo prossimo Attacco Pesante, fino a 420%",
+  "source": "Sussurro Derisorio; Sussurro Tagliente; Suzerain Frammentato"
+ },
+ {
+  "name": "Melee Assimilation",
+  "cat": "Melee",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Quando gli Scudi si rompono: +150% Danno Corpo a Corpo con Attacco Pesante e le uccisioni con Attacco Pesante ripristinano +30% degli Scudi massimi per 20s.",
+  "source": "Urano/Scoria's Angel (Schermaglia); Urano/The Kuva Wytch (Schermaglia)"
+ },
+ {
+  "name": "Melee Careen",
+  "cat": "Melee",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "x2.50 Danno Corpo a Corpo contro congelati nemici. Rotolando: Congela i nemici in un raggio di 5,5m, tempo di ricarica 2s.",
+  "source": "Descendia: Infernum 20, ricompensa triplo arcano (Steel Path); Descendia: Infernum 6 e 13, ricompensa arcano (Steel Path)"
+ },
+ {
+  "name": "Melee Crescendo",
+  "cat": "Melee",
+  "max": 5,
+  "rarity": "Leggendario",
+  "effect": "Con uccisione con Finisher: Guadagna 6 Combo Iniziale per il resto della missione",
+  "source": "Archimedea Profonda, ricompense Argento; Forziere Netracella Entrati (Livello 0 - 100); Archimedea Profonda, ricompense Oro"
+ },
+ {
+  "name": "Melee Doughty",
+  "cat": "Melee",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Guadagna 1.0x Danno Critico per ogni 10% Probabilità Stato Perforazione sulla tua arma corpo a corpo.",
+  "source": "H-09 Apex; H-09 Efervon Tank; Höllvania/Taglia Antivirus (Cache)"
+ },
+ {
+  "name": "Melee Duplicate",
+  "cat": "Melee",
+  "max": 5,
+  "rarity": "Leggendario",
+  "effect": "Con Colpi Critici base: 100% di probabilità che l'attacco colpisca una seconda volta",
+  "source": "Archimedea Profonda, ricompense Argento; Forziere Netracella Entrati (Livello 0 - 100); Archimedea Profonda, ricompense Oro"
+ },
+ {
+  "name": "Melee Exposure",
+  "cat": "Melee",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Lanciando un'abilità: Guadagna 60% Corrosivo Danno sui colpi corpo a corpo per 25s. Accumuli fino a 240%.",
+  "source": "Sussurro Derisorio; Sussurro Tagliente; Suzerain Frammentato"
+ },
+ {
+  "name": "Melee Fortification",
+  "cat": "Melee",
+  "max": 5,
+  "rarity": "Comune",
+  "effect": "Con uccisione corpo a corpo: +210 Armatura per 10s",
+  "source": "Sussurro Derisorio; Sussurro Tagliente; Suzerain Frammentato"
+ },
+ {
+  "name": "Melee Influence",
+  "cat": "Melee",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Con Stato Elettricità corpo a corpo: 20% di probabilità di applicare Stati elementali corpo a corpo ai nemici entro 20m per 18s. Non si rinnova mentre è attivo.",
+  "source": "Sussurro Derisorio; Sussurro Tagliente; Suzerain Frammentato"
+ },
+ {
+  "name": "Melee Retaliation",
+  "cat": "Melee",
+  "max": 5,
+  "rarity": "Comune",
+  "effect": "Guadagna 30% Danno Corpo a Corpo per ogni 200 Scudi attuali, fino a 420%. Bonus dimezzato con Overshield.",
+  "source": "Sussurro Derisorio; Sussurro Tagliente; Suzerain Frammentato"
+ },
+ {
+  "name": "Melee Scourge",
+  "cat": "Melee",
+  "max": 5,
+  "rarity": "Tau",
+  "effect": "Arcano melee di Fornax: vedi patch notes Tau per i valori a rango massimo.",
+  "source": "Ricompense Fornax (Tau)"
+ },
+ {
+  "name": "Melee Vortex",
+  "cat": "Melee",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Uccidi un nemico affetto da Stato Magnetico: 45% di probabilità di attirare i nemici entro 18m.",
+  "source": "Sussurro Derisorio; Sussurro Tagliente; Suzerain Frammentato"
+ },
+ {
+  "name": "Pax Bolt",
+  "cat": "Kitgun",
+  "max": 3,
+  "rarity": "Raro",
+  "effect": "Con uccisione con colpo alla testa: +30% Efficienza Abilità e +30% Potenza Abilità alla prossima abilità usata entro 4s.",
+  "source": "Solaris Uniti (Rude Zuud), Vecchio Amico"
+ },
+ {
+  "name": "Pax Charge",
+  "cat": "Kitgun",
+  "max": 3,
+  "rarity": "Raro",
+  "effect": "Il ritardo di ricarica della batteria è ridotto di +50%",
+  "source": "Solaris Uniti (Rude Zuud), Vecchio Amico"
+ },
+ {
+  "name": "Pax Seeker",
+  "cat": "Kitgun",
+  "max": 3,
+  "rarity": "Raro",
+  "effect": "Con uccisione con colpo alla testa: 4 projectiles burst from bersaglio e seek heads di vicini nemici.",
+  "source": "Solaris Uniti (Rude Zuud), Vecchio Amico"
+ },
+ {
+  "name": "Pax Soar",
+  "cat": "Kitgun",
+  "max": 3,
+  "rarity": "Raro",
+  "effect": "+50% Precisione in aria -50% Rinculo arma in aria +5s Durata planata/aggancio al muro",
+  "source": "Solaris Uniti (Rude Zuud), Vecchio Amico"
+ },
+ {
+  "name": "Residual Boils",
+  "cat": "Kitgun",
+  "max": 3,
+  "rarity": "Raro",
+  "effect": "Con uccisione Kitgun: 20% di probabilità di creare alveari volatili per 12s che esplodono quando i nemici si avvicinano infliggendo 80 danni da Fuoco entro 10m. Restando nell'area applica Fuoco come tipo di danno agli Arcani Theorem.",
+  "source": "Deimos/Deriva Cambion (Livello 30 - 40 Caveau di Isolamento Arcana), Rotazione A; Deimos/Deriva Cambion (Livello 30 - 40 Caveau di Isolamento), Rotazione A; Deimos/Deriva Cambion (Livello 40 - 50 Caveau di Isolamento Arcana), Rotazione A"
+ },
+ {
+  "name": "Residual Malodor",
+  "cat": "Kitgun",
+  "max": 3,
+  "rarity": "Raro",
+  "effect": "Con uccisione Kitgun: 20% di probabilità di creare una nebbia gelida per 12s, infliggendo 40 Ghiaccio Danno/s. Restando nell'area applica Ghiaccio Danno agli Arcani Theorem.",
+  "source": "Deimos/Deriva Cambion (Livello 30 - 40 Caveau di Isolamento Arcana), Rotazione B; Deimos/Deriva Cambion (Livello 30 - 40 Caveau di Isolamento), Rotazione B; Deimos/Deriva Cambion (Livello 40 - 50 Caveau di Isolamento Arcana), Rotazione B"
+ },
+ {
+  "name": "Residual Shock",
+  "cat": "Kitgun",
+  "max": 3,
+  "rarity": "Raro",
+  "effect": "Con uccisione Kitgun: 20% di probabilità di creare una punta elettrificata per 12s, infliggendo 200 Elettricità Danno in nemici entro 10m. Restando nell'area applica Elettricità Danno agli Arcani Theorem.",
+  "source": "Deimos/Deriva Cambion (Livello 30 - 40 Caveau di Isolamento Arcana), Rotazione A; Deimos/Deriva Cambion (Livello 30 - 40 Caveau di Isolamento), Rotazione A; Deimos/Deriva Cambion (Livello 40 - 50 Caveau di Isolamento Arcana), Rotazione A"
+ },
+ {
+  "name": "Residual Viremia",
+  "cat": "Kitgun",
+  "max": 3,
+  "rarity": "Raro",
+  "effect": "Con uccisione Kitgun: 20% di probabilità di creare una pozza di sangue tossico per 12s, infliggendo 40 Tossina Danno/s. Restando nell'area applica Tossina Danno agli Arcani Theorem.",
+  "source": "Deimos/Deriva Cambion (Livello 30 - 40 Caveau di Isolamento Arcana), Rotazione B; Deimos/Deriva Cambion (Livello 30 - 40 Caveau di Isolamento), Rotazione B; Deimos/Deriva Cambion (Livello 40 - 50 Caveau di Isolamento Arcana), Rotazione B"
+ },
+ {
+  "name": "Exodia Brave",
+  "cat": "Zaw",
+  "max": 3,
+  "rarity": "Raro",
+  "effect": "Con uccisione con Attacco Pesante: +5 Rigenerazione Energia per 4s. Accumuli fino a 3x.",
+  "source": "Ostron (Hok), Consanguineo"
+ },
+ {
+  "name": "Exodia Contagion",
+  "cat": "Zaw",
+  "max": 3,
+  "rarity": "Leggendario",
+  "effect": "Dopo un Bullet Jump o Doppio Salto: attaccare corpo a corpo durante la planata mirata lancia un proiettile che esplode all'impatto.",
+  "source": "Rifornimento Operativo, Difensore"
+ },
+ {
+  "name": "Exodia Epidemic",
+  "cat": "Zaw",
+  "max": 3,
+  "rarity": "Leggendario",
+  "effect": "Dopo un Bullet Jump o Doppio Salto: lo slam emette un'onda d'urto in avanti che sospende i nemici in aria per breve tempo.",
+  "source": "Rifornimento Operativo, Difensore"
+ },
+ {
+  "name": "Exodia Force",
+  "cat": "Zaw",
+  "max": 3,
+  "rarity": "Raro",
+  "effect": "Con uno Stato: 50% di probabilità di deal 200% Arma Danno in nemici entro 6m.",
+  "source": "Ostron (Hok), Consanguineo"
+ },
+ {
+  "name": "Exodia Hunt",
+  "cat": "Zaw",
+  "max": 3,
+  "rarity": "Raro",
+  "effect": "Con Ground Slam: 50% di probabilità di pull nemici entro 12m into melee range.",
+  "source": "Ostron (Hok), Consanguineo"
+ },
+ {
+  "name": "Exodia Might",
+  "cat": "Zaw",
+  "max": 3,
+  "rarity": "Raro",
+  "effect": "Con uccisione con Finisher: 50% di probabilità: +30% Furto di Vita per 8s",
+  "source": "Ostron (Hok), Consanguineo"
+ },
+ {
+  "name": "Exodia Triumph",
+  "cat": "Zaw",
+  "max": 3,
+  "rarity": "Non comune",
+  "effect": "+50% Aggiuntiva Probabilità Contatore Combo",
+  "source": "Ostron (Hok), Consanguineo"
+ },
+ {
+  "name": "Exodia Valor",
+  "cat": "Zaw",
+  "max": 3,
+  "rarity": "Non comune",
+  "effect": "+200% Aggiuntiva Probabilità Contatore Combo on Lifted nemici",
+  "source": "Ostron (Hok), Consanguineo"
+ },
+ {
+  "name": "Emergence Dissipate",
+  "cat": "Operatore",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "DURANTE VOID SLING: premi attacco corpo a corpo per dissipare il punto finale in un raggio di 10m. I nemici colpiti creano una Mote del Vuoto temporanea che ripristina 10 Energia alla raccolta.",
+  "source": "Thrax Centurion; Thrax Legatus; Angelo del Vuoto Vorace"
+ },
+ {
+  "name": "Emergence Renewed",
+  "cat": "Operatore",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Quando l'Energia si esaurisce: Aumenta la Rigenerazione Energia del 300% in 5s. Tempo di ricarica: 30s",
+  "source": "Thrax Centurion; Thrax Legatus; Angelo del Vuoto Vorace"
+ },
+ {
+  "name": "Emergence Savior",
+  "cat": "Operatore",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Con danno letale: Diventa invulnerabile per 5s e recupera 60% Curath. Tempo di ricarica: 90s",
+  "source": "Thrax Centurion; Thrax Legatus; Angelo del Vuoto Vorace"
+ },
+ {
+  "name": "Magus Accelerant",
+  "cat": "Operatore",
+  "max": 5,
+  "rarity": "Comune",
+  "effect": "Con Vuoto Sling: Riduce la resistenza nemica al danno Danno da Fuoco by 65%.",
+  "source": "Vox Solaris, Ombra"
+ },
+ {
+  "name": "Magus Aggress",
+  "cat": "Operatore",
+  "max": 5,
+  "rarity": "Non comune",
+  "effect": "Con Trasferenza corpo a corpo nel Warframe: Le lame pesanti infliggono +300% Danno Critico per 4 attacchi consecutivi. Tempo di ricarica 20s.",
+  "source": "Duviri, Portale Statico Undercroft (Steel Path); Duviri/Infinita: Livello 1 (Difficile); Duviri/Infinita: Livello 3 (Difficile)"
+ },
+ {
+  "name": "Magus Anomaly",
+  "cat": "Operatore",
+  "max": 5,
+  "rarity": "Comune",
+  "effect": "Con Trasferenza nel Warframe: Enemies entro 30m are pulled towards Warframe.",
+  "source": "Vox Solaris, Strumento"
+ },
+ {
+  "name": "Magus Cadence",
+  "cat": "Operatore",
+  "max": 5,
+  "rarity": "Non comune",
+  "effect": "Con Vuoto Sling: +90% Velocità di Scatto per 12s",
+  "source": "Le Piume, Strumento"
+ },
+ {
+  "name": "Magus Cloud",
+  "cat": "Operatore",
+  "max": 5,
+  "rarity": "Non comune",
+  "effect": "In Vuoto Mode: +300% Vuoto Sling Radius per 6s",
+  "source": "Le Piume, Strumento"
+ },
+ {
+  "name": "Magus Destruct",
+  "cat": "Operatore",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Con Vuoto Sling: Riduce la resistenza nemica al danno Perforazione Danno by 65%.",
+  "source": "Vox Solaris, Strumento"
+ },
+ {
+  "name": "Magus Drive",
+  "cat": "Operatore",
+  "max": 5,
+  "rarity": "Comune",
+  "effect": "Con Trasferenza nel Warframe: Aumenta la velocità K-Drive del 150% per 30s.",
+  "source": "Vox Solaris, Strumento"
+ },
+ {
+  "name": "Magus Elevate",
+  "cat": "Operatore",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Con Trasferenza nel Warframe: 95% di probabilità di restore 300 Curath a Warframe",
+  "source": "Le Piume, Architetto"
+ },
+ {
+  "name": "Magus Firewall",
+  "cat": "Operatore",
+  "max": 5,
+  "rarity": "Comune",
+  "effect": "In Vuoto Mode: Generate Vuoto Particles every 1s fino a 6 particles, ogni granting 12.5% Danno Reduction per 60s. Subire danni consuma una particella.",
+  "source": "Vox Solaris, Strumento"
+ },
+ {
+  "name": "Magus Glitch",
+  "cat": "Operatore",
+  "max": 5,
+  "rarity": "Non comune",
+  "effect": "Con Statica di Trasferenza: 102% di probabilità di negate Transference Static.",
+  "source": "Vox Solaris, Ombra"
+ },
+ {
+  "name": "Magus Husk",
+  "cat": "Operatore",
+  "max": 5,
+  "rarity": "Comune",
+  "effect": "Con Trasferenza fuori dal Warframe: +300 Armatura",
+  "source": "Le Piume, Osservatore"
+ },
+ {
+  "name": "Magus Lockdown",
+  "cat": "Operatore",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Con Vuoto Sling: Drop a mine that tethers fino a 10 nemici in 15m per 4s.",
+  "source": "Vox Solaris, Strumento"
+ },
+ {
+  "name": "Magus Melt",
+  "cat": "Operatore",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Con Vuoto Sling: Aumenta Danno da Fuoco in modalità Operatore del 30% per 15s, accumuli fino a 7x.",
+  "source": "Vox Solaris, Ombra"
+ },
+ {
+  "name": "Magus Nourish",
+  "cat": "Operatore",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Come Operatore: Restores 35 Curath/s a Warframe.",
+  "source": "Le Piume, Architetto"
+ },
+ {
+  "name": "Magus Overload",
+  "cat": "Operatore",
+  "max": 5,
+  "rarity": "Comune",
+  "effect": "Con Vuoto Sling: Stun robotic nemici per 3s, which then discharge Elettricità Danno infliggendo 80% di their Max Curath a anyone entro 25m.",
+  "source": "Vox Solaris, Ombra"
+ },
+ {
+  "name": "Magus Phase",
+  "cat": "Operatore",
+  "max": 5,
+  "rarity": "Tau",
+  "effect": "6% salute massima per accumulo di Impatto entro 15m, a rango massimo.",
+  "source": "Fratelli Hokra, Steel Path Tau (1 casuale su 5 + 2 Essenze d’Acciaio)"
+ },
+ {
+  "name": "Magus Repair",
+  "cat": "Operatore",
+  "max": 5,
+  "rarity": "Non comune",
+  "effect": "In Vuoto Mode: Cura Warframes entro 30m by 25% Curath/s.",
+  "source": "Vox Solaris, Ombra"
+ },
+ {
+  "name": "Magus Replenish",
+  "cat": "Operatore",
+  "max": 5,
+  "rarity": "Non comune",
+  "effect": "Con Vuoto Sling: Cura 30% Curath",
+  "source": "Le Piume, Strumento"
+ },
+ {
+  "name": "Magus Revert",
+  "cat": "Operatore",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Con Vuoto Sling: Use aguadagna entro 3s, a return Operator a their original position at no energy cost. Restores 60 Curath. 3s tempo di ricarica.",
+  "source": "Vox Solaris, Ombra"
+ },
+ {
+  "name": "Magus Vigor",
+  "cat": "Operatore",
+  "max": 5,
+  "rarity": "Comune",
+  "effect": "Con Trasferenza fuori dal Warframe: +600 Curath",
+  "source": "Le Piume, Mote"
+ },
+ {
+  "name": "Eternal Eradicate",
+  "cat": "Amp",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Con abilità Operatore: +60% Danno in Amps per 8s",
+  "source": "Thrax Centurion; Thrax Legatus; Angelo del Vuoto Vorace"
+ },
+ {
+  "name": "Eternal Logistics",
+  "cat": "Amp",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Con Vuoto Sling: +75% Amp Efficienza Munizioni per 8s",
+  "source": "Thrax Centurion; Thrax Legatus; Angelo del Vuoto Vorace"
+ },
+ {
+  "name": "Eternal Onslaught",
+  "cat": "Amp",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Quando l'Energia si esaurisce: 180% Probabilità Critica per 8s",
+  "source": "Thrax Centurion; Thrax Legatus; Angelo del Vuoto Vorace"
+ },
+ {
+  "name": "Virtuos Forge",
+  "cat": "Amp",
+  "max": 3,
+  "rarity": "Non comune",
+  "effect": "Colpendo: Converte 98% Vuoto Danno in Danno da Fuoco.",
+  "source": "Vox Solaris, Mano"
+ },
+ {
+  "name": "Virtuos Fury",
+  "cat": "Amp",
+  "max": 3,
+  "rarity": "Non comune",
+  "effect": "Con uno Stato: 20% di probabilità: +30% Danno per 4s",
+  "source": "Le Piume, Adepto"
+ },
+ {
+  "name": "Virtuos Ghost",
+  "cat": "Amp",
+  "max": 3,
+  "rarity": "Raro",
+  "effect": "Con colpo alla testa: 40% di probabilità: +60% Probabilità Stato per 12s",
+  "source": "Le Piume, Architetto"
+ },
+ {
+  "name": "Virtuos Null",
+  "cat": "Amp",
+  "max": 3,
+  "rarity": "Comune",
+  "effect": "Con un'uccisione: +20% Amp Rigenerazione Energiaeration per 4s",
+  "source": "Le Piume, Mote"
+ },
+ {
+  "name": "Virtuos Shadow",
+  "cat": "Amp",
+  "max": 3,
+  "rarity": "Raro",
+  "effect": "Con colpo alla testa: 40% di probabilità: +60% Probabilità Critica per 12s",
+  "source": "Le Piume, Architetto"
+ },
+ {
+  "name": "Virtuos Spike",
+  "cat": "Amp",
+  "max": 3,
+  "rarity": "Comune",
+  "effect": "Colpendo: Converte 98% Vuoto Danno in Perforazione Danno.",
+  "source": "Vox Solaris, Agente"
+ },
+ {
+  "name": "Virtuos Strike",
+  "cat": "Amp",
+  "max": 3,
+  "rarity": "Non comune",
+  "effect": "Con Colpo Critico: 20% di probabilità: +80% Danno Critico per 4s",
+  "source": "Le Piume, Strumento"
+ },
+ {
+  "name": "Virtuos Surge",
+  "cat": "Amp",
+  "max": 3,
+  "rarity": "Comune",
+  "effect": "Colpendo: Converte 98% Vuoto Danno in Elettricità Danno.",
+  "source": "Vox Solaris, Agente"
+ },
+ {
+  "name": "Virtuos Tempo",
+  "cat": "Amp",
+  "max": 3,
+  "rarity": "Comune",
+  "effect": "Con un'uccisione: 60% di probabilità: +60% Cadenza di Fuoco per 8s",
+  "source": "Le Piume, Osservatore"
+ },
+ {
+  "name": "Virtuos Trojan",
+  "cat": "Amp",
+  "max": 3,
+  "rarity": "Non comune",
+  "effect": "Colpendo: Converte 98% Vuoto Danno in Virale Danno.",
+  "source": "Vox Solaris, Mano"
+ },
+ {
+  "name": "Zid-An Asheir",
+  "cat": "Tektolyst Artifact",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "6% Probabilità Stato per tutte le armi Warframe per ogni nemico colpito con un Tauron Strike, fino a 300%. Il potenziamento dura 30s. +18% Carica Iniziale Tauron Strike.",
+  "source": "Prime Requisiti, Ribellione Perita Steel Path (Dark Refractory); Marie Leroux, La Cathédrale"
+ },
+ {
+  "name": "Zid-An Haras",
+  "cat": "Tektolyst Artifact",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "48% Warframe Efficienza Munizioni per 30s dopo aver eseguito un Tauron Strike. +18% Amp Efficienza Munizioni.",
+  "source": "Prime Requisiti, Ribellione Perita Steel Path (Dark Refractory); Marie Leroux, La Cathédrale"
+ },
+ {
+  "name": "Zid-An Osbok",
+  "cat": "Tektolyst Artifact",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Vuoto Slings strip 30% di nemico Overguard. When Overguard is stripped: +3x Amp Danno Critico per 15s.",
+  "source": "Prime Requisiti, Ribellione Perita Steel Path (Dark Refractory); Marie Leroux, La Cathédrale"
+ },
+ {
+  "name": "Zid-An Sek-Eel",
+  "cat": "Tektolyst Artifact",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Guadagna invisibility per 30s dopo aver attivato un Tauron Strike. +9% Velocità di Carica Tauron Strike.",
+  "source": "Prime Requisiti, Ribellione Perita Steel Path (Dark Refractory); Marie Leroux, La Cathédrale"
+ },
+ {
+  "name": "Zid-An Uskos",
+  "cat": "Tektolyst Artifact",
+  "max": 5,
+  "rarity": "Raro",
+  "effect": "Con uccisione Operatore e Tauron Strike: 2.4% danno da Fuoco per le Armi Primarie per tutta la missione, max 250%.",
+  "source": "Prime Requisiti, Ribellione Perita Steel Path (Dark Refractory); Marie Leroux, La Cathédrale"
+ }
+]
