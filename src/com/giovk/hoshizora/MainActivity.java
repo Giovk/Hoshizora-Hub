@@ -450,41 +450,75 @@ public class MainActivity extends Activity {
         Window w=dlg.getWindow();if(w!=null){w.setBackgroundDrawable(new ColorDrawable(Color.TRANSPARENT));
             w.setLayout((int)(getResources().getDisplayMetrics().widthPixels*0.92),(int)(getResources().getDisplayMetrics().heightPixels*0.72));}
     }
-    void downloadUpdate(String apkUrl,String apkName){
+    void downloadUpdate(final String apkUrl,final String apkName){
         if(android.os.Build.VERSION.SDK_INT>=26&&!getPackageManager().canRequestPackageInstalls()){
-            Toast.makeText(this,"Consenti a Hoshizora di installare aggiornamenti, poi riprova",Toast.LENGTH_LONG).show();
+            Toast.makeText(this,"Consenti una volta a Hoshizora di installare aggiornamenti, poi riprova",Toast.LENGTH_LONG).show();
             try{startActivity(new Intent(android.provider.Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES,Uri.parse("package:"+getPackageName())));}catch(Exception e){}
             return;
         }
-        try{
-            final android.app.DownloadManager dm=(android.app.DownloadManager)getSystemService(Context.DOWNLOAD_SERVICE);
-            android.app.DownloadManager.Request req=new android.app.DownloadManager.Request(Uri.parse(apkUrl));
-            req.setTitle("Hoshizora");
-            req.setDescription("Download aggiornamento in corso");
-            req.setNotificationVisibility(android.app.DownloadManager.Request.VISIBILITY_VISIBLE_NOTIFY_COMPLETED);
-            req.setMimeType("application/vnd.android.package-archive");
-            req.setDestinationInExternalFilesDir(this,android.os.Environment.DIRECTORY_DOWNLOADS,apkName.isEmpty()?"hoshizora.apk":apkName);
-            final long downloadId=dm.enqueue(req);
-            Toast.makeText(this,"Download aggiornamento avviato",Toast.LENGTH_LONG).show();
-            android.content.BroadcastReceiver receiver=new android.content.BroadcastReceiver(){
-                public void onReceive(Context context,Intent intent){
-                    long id=intent.getLongExtra(android.app.DownloadManager.EXTRA_DOWNLOAD_ID,-1);
-                    if(id!=downloadId)return;
-                    try{unregisterReceiver(this);}catch(Exception e){}
-                    Uri uri=dm.getUriForDownloadedFile(downloadId);
-                    if(uri==null){Toast.makeText(MainActivity.this,"Download non riuscito",Toast.LENGTH_LONG).show();return;}
-                    Intent install=new Intent(Intent.ACTION_VIEW);
-                    install.setDataAndType(uri,"application/vnd.android.package-archive");
-                    install.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION|Intent.FLAG_ACTIVITY_NEW_TASK);
-                    try{startActivity(install);}catch(Exception e){Toast.makeText(MainActivity.this,"Apri il file scaricato per installare l'aggiornamento",Toast.LENGTH_LONG).show();}
-                }
-            };
-            android.content.IntentFilter filter=new android.content.IntentFilter(android.app.DownloadManager.ACTION_DOWNLOAD_COMPLETE);
-            if(android.os.Build.VERSION.SDK_INT>=33)registerReceiver(receiver,filter,Context.RECEIVER_EXPORTED);
-            else registerReceiver(receiver,filter);
-        }catch(Exception e){
-            try{startActivity(new Intent(Intent.ACTION_VIEW,Uri.parse(apkUrl)));}catch(Exception e2){}
+        Toast.makeText(this,"Scarico e installo l'aggiornamento…",Toast.LENGTH_LONG).show();
+        new Thread(new Runnable(){public void run(){
+            File apkFile=null;
+            try{
+                File dir=new File(getCacheDir(),"updates"); if(!dir.exists())dir.mkdirs();
+                apkFile=new File(dir,apkName==null||apkName.isEmpty()?"hoshizora-update.apk":apkName);
+                java.net.HttpURLConnection conn=(java.net.HttpURLConnection)new java.net.URL(apkUrl).openConnection();
+                conn.setInstanceFollowRedirects(true);conn.setConnectTimeout(15000);conn.setReadTimeout(30000);
+                conn.setRequestProperty("User-Agent","Hoshizora-Android");
+                InputStream in=conn.getInputStream();FileOutputStream out=new FileOutputStream(apkFile);
+                byte[] buf=new byte[16384];int n;while((n=in.read(buf))>0)out.write(buf,0,n);
+                out.flush();out.close();in.close();
+                installUpdate(apkFile);
+            }catch(final Exception e){
+                runOnUiThread(new Runnable(){public void run(){
+                    Toast.makeText(MainActivity.this,"Aggiornamento non riuscito, riprova più tardi",Toast.LENGTH_LONG).show();
+                }});
+            }
+        }}).start();
+    }
+    void installUpdate(File apkFile)throws Exception{
+        android.content.pm.PackageInstaller installer=getPackageManager().getPackageInstaller();
+        android.content.pm.PackageInstaller.SessionParams params=new android.content.pm.PackageInstaller.SessionParams(
+            android.content.pm.PackageInstaller.SessionParams.MODE_FULL_INSTALL);
+        params.setAppPackageName(getPackageName());
+        if(android.os.Build.VERSION.SDK_INT>=31){
+            params.setRequireUserAction(android.content.pm.PackageInstaller.SessionParams.USER_ACTION_NOT_REQUIRED);
         }
+        if(android.os.Build.VERSION.SDK_INT>=34){
+            try{params.setRequestUpdateOwnership(true);}catch(Exception ignored){}
+        }
+        int sessionId=installer.createSession(params);
+        android.content.pm.PackageInstaller.Session session=installer.openSession(sessionId);
+        InputStream in=new FileInputStream(apkFile);
+        OutputStream out=session.openWrite("hoshizora-update.apk",0,apkFile.length());
+        byte[] buf=new byte[16384];int n;while((n=in.read(buf))>0)out.write(buf,0,n);
+        session.fsync(out);out.close();in.close();
+        final String action=getPackageName()+".UPDATE_INSTALL_RESULT";
+        android.content.BroadcastReceiver receiver=new android.content.BroadcastReceiver(){
+            public void onReceive(Context context,Intent intent){
+                int status=intent.getIntExtra(android.content.pm.PackageInstaller.EXTRA_STATUS,-999);
+                if(status==android.content.pm.PackageInstaller.STATUS_PENDING_USER_ACTION){
+                    Intent confirm=(Intent)intent.getParcelableExtra(Intent.EXTRA_INTENT);
+                    if(confirm!=null){confirm.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);startActivity(confirm);}
+                    return;
+                }
+                try{unregisterReceiver(this);}catch(Exception ignored){}
+                if(status==android.content.pm.PackageInstaller.STATUS_SUCCESS){
+                    Toast.makeText(MainActivity.this,"Hoshizora aggiornato",Toast.LENGTH_LONG).show();
+                }else if(status!=android.content.pm.PackageInstaller.STATUS_FAILURE_ABORTED){
+                    Toast.makeText(MainActivity.this,"Installazione aggiornamento non riuscita",Toast.LENGTH_LONG).show();
+                }
+            }
+        };
+        android.content.IntentFilter filter=new android.content.IntentFilter(action);
+        if(android.os.Build.VERSION.SDK_INT>=33)registerReceiver(receiver,filter,Context.RECEIVER_NOT_EXPORTED);
+        else registerReceiver(receiver,filter);
+        Intent result=new Intent(action);result.setPackage(getPackageName());
+        int flags=android.app.PendingIntent.FLAG_UPDATE_CURRENT;
+        if(android.os.Build.VERSION.SDK_INT>=31)flags|=android.app.PendingIntent.FLAG_MUTABLE;
+        android.app.PendingIntent pending=android.app.PendingIntent.getBroadcast(this,sessionId,result,flags);
+        session.commit(pending.getIntentSender());
+        session.close();
     }
     boolean maybeShowUpdateThanks(){
         String current=appVersion();
@@ -513,7 +547,7 @@ public class MainActivity extends Activity {
     }
     void showReleaseNotes(){
         showDialog("Note di rilascio","Hoshizora • branch c",
-        "✦ v"+appVersion()+" — 01/01/2027\n• Nasce l’app Hoshizora tutta in Java.\n• Home hub con informazioni del Discord: membri online e membri totali aggiornati da Discord, senza token dentro l’app.\n• Checklist Arcani spostata nel menu laterale, con i 179 arcani, ricerca, filtri, copie, rango, importa ed esporta.\n• Sezioni clan Warframe, eventi e giveaway, video e social.\n• App separata dalla Checklist Arcani: può convivere con la branch b sul telefono.\n• A ogni apertura Hoshizora controlla GitHub Releases: se c’è una nuova versione appare un popup che chiede se vuoi aggiornare; se sei già aggiornato non appare nulla.\n• Alla prima apertura dopo un aggiornamento, Hoshizora ti ringrazia con un popup dedicato.\n• Versione Apple prevista più avanti.");
+        "✦ v"+appVersion()+" — 01/01/2027\n• Nasce l’app Hoshizora tutta in Java.\n• Home hub con informazioni del Discord: membri online e membri totali aggiornati da Discord, senza token dentro l’app.\n• Checklist Arcani spostata nel menu laterale, con i 179 arcani, ricerca, filtri, copie, rango, importa ed esporta.\n• Sezioni clan Warframe, eventi e giveaway, video e social.\n• App separata dalla Checklist Arcani: può convivere con la branch b sul telefono.\n• A ogni apertura Hoshizora controlla GitHub Releases: se c’è una nuova versione appare un popup che chiede se vuoi aggiornare; se sei già aggiornato non appare nulla.\n• Alla prima apertura dopo un aggiornamento, Hoshizora ti ringrazia con un popup dedicato.\n• Dopo aver scelto SÌ, AGGIORNA, Hoshizora scarica e installa da sola la nuova versione quando Android lo consente, senza chiederti di reinstallarla.\n• Versione Apple prevista più avanti.");
     }
     @Override public void onBackPressed(){if(drawer!=null&&drawer.getVisibility()==View.VISIBLE){toggleDrawer(false);}else if(!currentSection.equals("home")){showSection("home");}else super.onBackPressed();}
     @Override protected void onCreate(Bundle saved){

@@ -34,5 +34,5 @@ App hub informazioni del Discord Hoshizora. Base di partenza: branch b attuale d
 - Android tutta in Java e APK; versione Apple prevista più avanti.
 - Repository GitHub pubblica `Giovk/Hoshizora-Hub`, branch `branch-c`.
 - 13 file di testo caricati nel commit `10b09c1f5c2e9b552e0b0aebe42d65bc0d6b9d4d`; 11 immagini (sfondo e icone) aggiunte da GitHub web il 2027-01-01.
-- Repository resa pubblica il 2027-01-01 su richiesta di Giovk; aggiornamenti GitHub Releases attivi da `Giovk/Hoshizora-Hub`, controllo a ogni apertura e popup solo se disponibile una versione più recente; popup di ringraziamento alla prima apertura dopo l’aggiornamento.
+- Repository resa pubblica il 2027-01-01 su richiesta di Giovk; aggiornamenti GitHub Releases attivi da `Giovk/Hoshizora-Hub`, controllo a ogni apertura e popup solo se disponibile una versione più recente; popup di ringraziamento alla prima apertura dopo l’aggiornamento; installazione automatica dopo conferma utente quando Android lo consente (PackageInstaller, Android 12+).
 - APK update `1.0.1-c` (versionCode 2) compilata e consegnata il 2027-01-01 con sfondo e icone.

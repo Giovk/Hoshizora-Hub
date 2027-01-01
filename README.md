@@ -8,7 +8,7 @@ App Android tutta in Java per la community Hoshizora, hub italiano Warframe.
 - Membri online e membri totali letti dall’invito Discord pubblico, senza token dentro l’app.
 - Checklist Arcani Warframe nel menu laterale: 179 arcani, ricerca, filtri, copie, rango, importa ed esporta JSON.
 - Sezioni clan Warframe, eventi e giveaway, video e social.
-- Aggiornamenti Android tramite GitHub Releases della repository pubblica `Giovk/Hoshizora-Hub`: controllo a ogni apertura e popup solo se è disponibile una versione più recente; alla prima apertura dopo l’aggiornamento appare un popup di ringraziamento.
+- Aggiornamenti Android tramite GitHub Releases della repository pubblica `Giovk/Hoshizora-Hub`: controllo a ogni apertura e popup solo se è disponibile una versione più recente; alla prima apertura dopo l’aggiornamento appare un popup di ringraziamento; dopo la conferma dell’utente l’installazione è automatica quando Android lo consente.
 
 ## Branch
 
