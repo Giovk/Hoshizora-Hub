@@ -429,7 +429,7 @@ public class MainActivity extends Activity {
     String updateGuideText(){
         String permission=canInstallUpdates()
             ? "✓ L'autorizzazione è già attiva su questo telefono: puoi procedere direttamente con l'aggiornamento."
-            : "⚠ Su questo telefono l'autorizzazione non è ancora attiva: quando provi ad aggiornare, Hoshizora ti manda nelle impostazioni Android per darla. Dopo averla data, chiudi e riapri Hoshizora (riavviala) e solo dopo procedi con l'aggiornamento.";
+            : "⚠ Su questo telefono l'autorizzazione non è ancora attiva: quando provi ad aggiornare, Hoshizora ti manda nelle impostazioni Android per darla. Dopo averla data, riavvia Hoshizora (chiudila e riaprila) oppure, senza riavviarla, cerca di nuovo l'aggiornamento dal menu con «Controlla aggiornamenti»: poi procedi con l'aggiornamento.";
         return "✦ 1. AUTORIZZAZIONE A INSTALLARE ALTRE APP\nPer aggiornarsi da sola, Hoshizora deve avere l'autorizzazione Android che permette a un'app di installarne altre. Va data una volta sola, nelle impostazioni del telefono, alla voce per Hoshizora.\n\n"+permission+"\n\n✦ 2. VERIFICA DELL'APP DURANTE L'AGGIORNAMENTO\nDurante l'installazione Google Play Protect potrebbe chiedere di verificare l'app, con la finestra «Analisi dell'app consigliata»: è il controllo normale per le app fuori dal Play Store. Premi «Analizza l'app» e lascia che il controllo finisca: poi l'aggiornamento si installa.\n\n✦ 3. DOPO L'AGGIORNAMENTO\nAlla prima apertura della nuova versione Hoshizora ti ringrazia. I tuoi dati restano salvati.";
     }
     void showUpdateGuide(){
@@ -462,7 +462,7 @@ public class MainActivity extends Activity {
         bg.setCornerRadius(dp(24));bg.setStroke(dp(1),STROKE_GOLD);box.setBackground(bg);box.setPadding(dp(24),dp(24),dp(24),dp(24));
         TextView star=tv("✦  H O S H I Z O R A  ✦",12,GOLD,true);star.setGravity(Gravity.CENTER);star.setLetterSpacing(0.16f);box.addView(star);
         TextView t=tv("Autorizzazione data ✓",20,GOLD,true);t.setGravity(Gravity.CENTER);t.setPadding(0,dp(8),0,0);box.addView(t);
-        TextView body=tv("Ora riavvia Hoshizora: chiudila e riaprila. Solo dopo il riavvio procedi con l'aggiornamento, che ti verrà riproposto all'apertura.\n\nDurante l'installazione, se Google Play Protect chiede la verifica dell'app («Analisi dell'app consigliata»), premi «Analizza l'app».",16,Color.WHITE,false);
+        TextView body=tv("Ora puoi riavviare Hoshizora (chiuderla e riaprirla): l'aggiornamento ti verrà riproposto all'apertura.\n\nOppure, senza riavviare l'app, puoi cercare di nuovo l'aggiornamento dal menu con «Controlla aggiornamenti» e procedere da lì.\n\nDurante l'installazione, se Google Play Protect chiede la verifica dell'app («Analisi dell'app consigliata»), premi «Analizza l'app».",16,Color.WHITE,false);
         body.setLineSpacing(dp(8),1f);body.setPadding(0,dp(16),0,dp(8));box.addView(body);
         final AlertDialog dlg=new AlertDialog.Builder(this).setView(box).create();
         Button restart=btn("RIAVVIA HOSHIZORA");
@@ -474,6 +474,9 @@ public class MainActivity extends Activity {
             }catch(Exception e){dlg.dismiss();Toast.makeText(MainActivity.this,"Chiudi e riapri Hoshizora",Toast.LENGTH_LONG).show();}
         }});
         LinearLayout.LayoutParams rlp=new LinearLayout.LayoutParams(-1,dp(48));rlp.setMargins(0,dp(16),0,0);box.addView(restart,rlp);
+        Button checkNow=btnGlass("CERCA AGGIORNAMENTO DAL MENU");
+        checkNow.setOnClickListener(new View.OnClickListener(){public void onClick(View v){dlg.dismiss();checkUpdates(true);}});
+        LinearLayout.LayoutParams cnlp=new LinearLayout.LayoutParams(-1,dp(48));cnlp.setMargins(0,dp(8),0,0);box.addView(checkNow,cnlp);
         Button later=btnGlass("LA RIAVVIO IO DOPO");
         later.setOnClickListener(new View.OnClickListener(){public void onClick(View v){dlg.dismiss();}});
         LinearLayout.LayoutParams llp=new LinearLayout.LayoutParams(-1,dp(48));llp.setMargins(0,dp(8),0,0);box.addView(later,llp);
@@ -500,7 +503,7 @@ public class MainActivity extends Activity {
         ScrollView sv=new ScrollView(this);
         String warn=canInstallUpdates()
             ? "\n\n⚠ PRIMA DI AGGIORNARE\nL'autorizzazione a installare altre app è già attiva ✓. Durante l'installazione Google Play Protect potrebbe chiedere la verifica dell'app («Analisi dell'app consigliata»): premi «Analizza l'app» e lascia finire il controllo."
-            : "\n\n⚠ PRIMA DI AGGIORNARE\nPer aggiornare, Hoshizora deve avere l'autorizzazione Android che permette a un'app di installarne altre, e su questo telefono non è ancora attiva: toccando SÌ, AGGIORNA ti mando nelle impostazioni per darla. Dopo averla data, riavvia Hoshizora (chiudila e riaprila) e solo dopo procedi con l'aggiornamento.\nDurante l'installazione Google Play Protect potrebbe anche chiedere la verifica dell'app («Analisi dell'app consigliata»): premi «Analizza l'app» e lascia finire il controllo.";
+            : "\n\n⚠ PRIMA DI AGGIORNARE\nPer aggiornare, Hoshizora deve avere l'autorizzazione Android che permette a un'app di installarne altre, e su questo telefono non è ancora attiva: toccando SÌ, AGGIORNA ti mando nelle impostazioni per darla. Dopo averla data, riavvia Hoshizora (chiudila e riaprila) oppure cerca di nuovo l'aggiornamento dal menu con «Controlla aggiornamenti», senza riavviare l'app: poi procedi con l'aggiornamento.\nDurante l'installazione Google Play Protect potrebbe anche chiedere la verifica dell'app («Analisi dell'app consigliata»): premi «Analizza l'app» e lascia finire il controllo.";
         TextView body=tv((notes==null||notes.trim().isEmpty()?"Nuova versione di Hoshizora pronta da installare. I tuoi dati restano salvati.":notes.trim())+warn,16,Color.WHITE,false);
         body.setLineSpacing(dp(8),1f);body.setPadding(0,dp(16),0,dp(8));sv.addView(body);
         box.addView(sv,new LinearLayout.LayoutParams(-1,0,1f));
@@ -521,7 +524,7 @@ public class MainActivity extends Activity {
     void downloadUpdate(final String apkUrl,final String apkName){
         if(!canInstallUpdates()){
             prefs.edit().putBoolean("awaiting_install_permission",true).apply();
-            Toast.makeText(this,"Dai a Hoshizora l'autorizzazione a installare altre app, poi riavviala",Toast.LENGTH_LONG).show();
+            Toast.makeText(this,"Dai a Hoshizora l'autorizzazione a installare altre app, poi riavviala o cerca l'aggiornamento dal menu",Toast.LENGTH_LONG).show();
             try{startActivity(new Intent(android.provider.Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES,Uri.parse("package:"+getPackageName())));}catch(Exception e){}
             return;
         }
@@ -616,7 +619,7 @@ public class MainActivity extends Activity {
     }
     void showReleaseNotes(){
         showDialog("Note di rilascio","Hoshizora • branch c",
-        "✦ v"+appVersion()+" — 01/01/2027\n• Nasce l’app Hoshizora tutta in Java.\n• Home hub con informazioni del Discord: membri online e membri totali aggiornati da Discord, senza token dentro l’app.\n• Checklist Arcani spostata nel menu laterale, con i 179 arcani, ricerca, filtri, copie, rango, importa ed esporta.\n• Sezioni clan Warframe, eventi e giveaway, video e social.\n• App separata dalla Checklist Arcani: può convivere con la branch b sul telefono.\n• A ogni apertura Hoshizora controlla GitHub Releases: se c’è una nuova versione appare un popup che chiede se vuoi aggiornare; se sei già aggiornato non appare nulla.\n• Alla prima apertura dopo un aggiornamento, Hoshizora ti ringrazia con un popup dedicato.\n• Dopo aver scelto SÌ, AGGIORNA, Hoshizora scarica e installa da sola la nuova versione quando Android lo consente, senza chiederti di reinstallarla.\n• Nella home resta solo il Linktree per i social, senza pulsanti separati TikTok e Instagram.\n• La Checklist Arcani sta solo nel menu laterale: tolta la scheda dalla home.\n• Prima di ogni aggiornamento l’app avvisa dell’autorizzazione a installare altre app (con riavvio dopo averla data) e della verifica Play Protect; nel menu trovi «Come aggiornare l’app» per rileggerlo.\n• Versione Apple prevista più avanti.");
+        "✦ v"+appVersion()+" — 01/01/2027\n• Nasce l’app Hoshizora tutta in Java.\n• Home hub con informazioni del Discord: membri online e membri totali aggiornati da Discord, senza token dentro l’app.\n• Checklist Arcani spostata nel menu laterale, con i 179 arcani, ricerca, filtri, copie, rango, importa ed esporta.\n• Sezioni clan Warframe, eventi e giveaway, video e social.\n• App separata dalla Checklist Arcani: può convivere con la branch b sul telefono.\n• A ogni apertura Hoshizora controlla GitHub Releases: se c’è una nuova versione appare un popup che chiede se vuoi aggiornare; se sei già aggiornato non appare nulla.\n• Alla prima apertura dopo un aggiornamento, Hoshizora ti ringrazia con un popup dedicato.\n• Dopo aver scelto SÌ, AGGIORNA, Hoshizora scarica e installa da sola la nuova versione quando Android lo consente, senza chiederti di reinstallarla.\n• Nella home resta solo il Linktree per i social, senza pulsanti separati TikTok e Instagram.\n• La Checklist Arcani sta solo nel menu laterale: tolta la scheda dalla home.\n• Prima di ogni aggiornamento l’app avvisa dell’autorizzazione a installare altre app (con riavvio dopo averla data) e della verifica Play Protect; nel menu trovi «Come aggiornare l’app» per rileggerlo; dopo l’autorizzazione puoi anche cercare di nuovo l’aggiornamento dal menu invece di riavviare l’app.\n• Versione Apple prevista più avanti.");
     }
     @Override protected void onResume(){super.onResume();maybeShowRestartAfterPermission();}
     @Override public void onBackPressed(){if(drawer!=null&&drawer.getVisibility()==View.VISIBLE){toggleDrawer(false);}else if(!currentSection.equals("home")){showSection("home");}else super.onBackPressed();}
