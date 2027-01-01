@@ -143,6 +143,9 @@ public class MainActivity extends Activity {
         }
         Button close=btn("CHIUDI");close.setOnClickListener(new View.OnClickListener(){public void onClick(View v){dlg.dismiss();}});
         LinearLayout.LayoutParams clp=new LinearLayout.LayoutParams(-1,dp(48));clp.setMargins(0,dp(8),0,0);box.addView(close,clp);
+        dlg.setOnDismissListener(new android.content.DialogInterface.OnDismissListener(){
+            public void onDismiss(android.content.DialogInterface d){updateDialogShowing=false;}
+        });
         dlg.show();
         Window w=dlg.getWindow();if(w!=null){w.setBackgroundDrawable(new ColorDrawable(Color.TRANSPARENT));
             w.setLayout((int)(getResources().getDisplayMetrics().widthPixels*0.92),(int)(getResources().getDisplayMetrics().heightPixels*(items.length>5?0.82:0.56)));}
@@ -172,6 +175,9 @@ public class MainActivity extends Activity {
         final AlertDialog dlg=new AlertDialog.Builder(this).setView(box).create();
         Button close=btn("CHIUDI");close.setOnClickListener(new View.OnClickListener(){public void onClick(View v){dlg.dismiss();}});
         LinearLayout.LayoutParams clp=new LinearLayout.LayoutParams(-1,dp(48));clp.setMargins(0,dp(16),0,0);box.addView(close,clp);
+        dlg.setOnDismissListener(new android.content.DialogInterface.OnDismissListener(){
+            public void onDismiss(android.content.DialogInterface d){updateDialogShowing=false;}
+        });
         dlg.show();
         Window w=dlg.getWindow();if(w!=null){w.setBackgroundDrawable(new ColorDrawable(Color.TRANSPARENT));w.setLayout((int)(getResources().getDisplayMetrics().widthPixels*0.92), (int)(getResources().getDisplayMetrics().heightPixels*0.82));}
     }
@@ -357,9 +363,11 @@ public class MainActivity extends Activity {
         scrim.setVisibility(open?View.VISIBLE:View.GONE);
     }
     // --- Aggiornamenti da GitHub Releases ---
-    // Da compilare quando il repository pubblico esiste: proprietario e nome repo.
-    static final String GITHUB_OWNER="";
-    static final String GITHUB_REPO="hoshizora-app";
+    // Repository pubblico: a ogni apertura controlla l'ultima release; il popup
+    // appare solo se la versione pubblicata è più recente di quella installata.
+    static final String GITHUB_OWNER="Giovk";
+    static final String GITHUB_REPO="Hoshizora-Hub";
+    boolean updateDialogShowing=false;
     int[] parseVersion(String v){
         try{
             String clean=v.trim(); if(clean.startsWith("v"))clean=clean.substring(1);
@@ -415,23 +423,28 @@ public class MainActivity extends Activity {
         }}).start();
     }
     void showUpdateDialog(final String tag,String notes,final String apkUrl,final String apkName){
+        if(updateDialogShowing||isFinishing())return;
+        updateDialogShowing=true;
         LinearLayout box=new LinearLayout(this);box.setOrientation(LinearLayout.VERTICAL);
         GradientDrawable bg=new GradientDrawable(GradientDrawable.Orientation.TOP_BOTTOM,new int[]{Color.argb(242,28,42,88),Color.argb(242,8,14,36)});
         bg.setCornerRadius(dp(24));bg.setStroke(dp(1),STROKE_GOLD);box.setBackground(bg);box.setPadding(dp(24),dp(24),dp(24),dp(24));
         TextView star=tv("✦  H O S H I Z O R A  ✦",12,GOLD,true);star.setGravity(Gravity.CENTER);star.setLetterSpacing(0.16f);box.addView(star);
-        TextView t=tv("Aggiornamento disponibile",20,GOLD,true);t.setGravity(Gravity.CENTER);t.setPadding(0,dp(8),0,0);box.addView(t);
+        TextView t=tv("Vuoi aggiornare Hoshizora?",20,GOLD,true);t.setGravity(Gravity.CENTER);t.setPadding(0,dp(8),0,0);box.addView(t);
         TextView st=tv("Versione "+tag.replace("v","")+"  •  hai la "+appVersion(),12,MUTED,false);st.setGravity(Gravity.CENTER);st.setPadding(0,dp(8),0,0);box.addView(st);
         ScrollView sv=new ScrollView(this);
         TextView body=tv(notes==null||notes.trim().isEmpty()?"Nuova versione di Hoshizora pronta da installare. I tuoi dati restano salvati.":notes.trim(),16,Color.WHITE,false);
         body.setLineSpacing(dp(8),1f);body.setPadding(0,dp(16),0,dp(8));sv.addView(body);
         box.addView(sv,new LinearLayout.LayoutParams(-1,0,1f));
         final AlertDialog dlg=new AlertDialog.Builder(this).setView(box).create();
-        Button update=btn("AGGIORNA ORA");
+        Button update=btn("SÌ, AGGIORNA");
         update.setOnClickListener(new View.OnClickListener(){public void onClick(View v){dlg.dismiss();downloadUpdate(apkUrl,apkName);}});
         LinearLayout.LayoutParams ulp=new LinearLayout.LayoutParams(-1,dp(48));ulp.setMargins(0,dp(16),0,0);box.addView(update,ulp);
-        Button later=btnGlass("PIÙ TARDI");
+        Button later=btnGlass("NO, NON ORA");
         later.setOnClickListener(new View.OnClickListener(){public void onClick(View v){dlg.dismiss();}});
         LinearLayout.LayoutParams llp=new LinearLayout.LayoutParams(-1,dp(48));llp.setMargins(0,dp(8),0,0);box.addView(later,llp);
+        dlg.setOnDismissListener(new android.content.DialogInterface.OnDismissListener(){
+            public void onDismiss(android.content.DialogInterface d){updateDialogShowing=false;}
+        });
         dlg.show();
         Window w=dlg.getWindow();if(w!=null){w.setBackgroundDrawable(new ColorDrawable(Color.TRANSPARENT));
             w.setLayout((int)(getResources().getDisplayMetrics().widthPixels*0.92),(int)(getResources().getDisplayMetrics().heightPixels*0.72));}
@@ -474,7 +487,7 @@ public class MainActivity extends Activity {
     }
     void showReleaseNotes(){
         showDialog("Note di rilascio","Hoshizora • branch c",
-        "✦ v"+appVersion()+" — 01/01/2027\n• Nasce l’app Hoshizora tutta in Java.\n• Home hub con informazioni del Discord: membri online e membri totali aggiornati da Discord, senza token dentro l’app.\n• Checklist Arcani spostata nel menu laterale, con i 179 arcani, ricerca, filtri, copie, rango, importa ed esporta.\n• Sezioni clan Warframe, eventi e giveaway, video e social.\n• App separata dalla Checklist Arcani: può convivere con la branch b sul telefono.\n• Aggiornamenti da GitHub Releases predisposti, da attivare quando la repository è collegata.\n• Versione Apple prevista più avanti.");
+        "✦ v"+appVersion()+" — 01/01/2027\n• Nasce l’app Hoshizora tutta in Java.\n• Home hub con informazioni del Discord: membri online e membri totali aggiornati da Discord, senza token dentro l’app.\n• Checklist Arcani spostata nel menu laterale, con i 179 arcani, ricerca, filtri, copie, rango, importa ed esporta.\n• Sezioni clan Warframe, eventi e giveaway, video e social.\n• App separata dalla Checklist Arcani: può convivere con la branch b sul telefono.\n• A ogni apertura Hoshizora controlla GitHub Releases: se c’è una nuova versione appare un popup che chiede se vuoi aggiornare; se sei già aggiornato non appare nulla.\n• Versione Apple prevista più avanti.");
     }
     @Override public void onBackPressed(){if(drawer!=null&&drawer.getVisibility()==View.VISIBLE){toggleDrawer(false);}else if(!currentSection.equals("home")){showSection("home");}else super.onBackPressed();}
     @Override protected void onCreate(Bundle saved){
