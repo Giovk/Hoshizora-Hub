@@ -12,7 +12,7 @@ App hub informazioni del Discord Hoshizora. Base di partenza: branch b attuale d
 - Output APK previsto: `~/workspace/your_files/hoshizora-hub-branch-c/`.
 
 ## Sezioni previste
-1. Home Hoshizora: nome, «Verso le stelle, insieme», pulsante Entra nel Discord, novità in evidenza, mini progresso arcani.
+1. Home Hoshizora: nome, «Verso le stelle, insieme», pulsante Entra nel Discord.
 2. Discord: invito, canali principali, come iniziare e ruoli.
 3. Clan Warframe: informazioni oneste sul clan e iscrizione con nickname in gioco + screenshot per verifica staff.
 4. Eventi e giveaway: stato attuale e regole complete quando un giveaway è attivo.
