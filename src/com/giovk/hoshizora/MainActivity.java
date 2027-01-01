@@ -368,6 +368,7 @@ public class MainActivity extends Activity {
     static final String GITHUB_OWNER="Giovk";
     static final String GITHUB_REPO="Hoshizora-Hub";
     boolean updateDialogShowing=false;
+    boolean hadExistingInstallData=false;
     int[] parseVersion(String v){
         try{
             String clean=v.trim(); if(clean.startsWith("v"))clean=clean.substring(1);
@@ -485,13 +486,39 @@ public class MainActivity extends Activity {
             try{startActivity(new Intent(Intent.ACTION_VIEW,Uri.parse(apkUrl)));}catch(Exception e2){}
         }
     }
+    boolean maybeShowUpdateThanks(){
+        String current=appVersion();
+        String last=prefs.getString("last_seen_version","");
+        boolean updated=(!last.isEmpty()&&isNewer(current,last))||(last.isEmpty()&&hadExistingInstallData);
+        prefs.edit().putString("last_seen_version",current).apply();
+        if(!updated)return false;
+        LinearLayout box=new LinearLayout(this);box.setOrientation(LinearLayout.VERTICAL);
+        GradientDrawable bg=new GradientDrawable(GradientDrawable.Orientation.TOP_BOTTOM,new int[]{Color.argb(242,28,42,88),Color.argb(242,8,14,36)});
+        bg.setCornerRadius(dp(24));bg.setStroke(dp(1),STROKE_GOLD);box.setBackground(bg);box.setPadding(dp(24),dp(24),dp(24),dp(24));
+        TextView star=tv("✦  H O S H I Z O R A  ✦",12,GOLD,true);star.setGravity(Gravity.CENTER);star.setLetterSpacing(0.16f);box.addView(star);
+        TextView t=tv("Grazie per aver aggiornato!",21,GOLD,true);t.setGravity(Gravity.CENTER);t.setPadding(0,dp(10),0,0);box.addView(t);
+        TextView body=tv("Grazie per aver aggiornato Hoshizora alla versione "+current+".\n\nI tuoi dati sono rimasti salvati. Verso le stelle, insieme 🌠",16,Color.WHITE,false);
+        body.setGravity(Gravity.CENTER);body.setLineSpacing(dp(8),1f);body.setPadding(0,dp(16),0,dp(8));box.addView(body);
+        final AlertDialog dlg=new AlertDialog.Builder(this).setView(box).create();
+        Button ok=btn("PREGO, INIZIAMO");
+        ok.setOnClickListener(new View.OnClickListener(){public void onClick(View v){dlg.dismiss();}});
+        LinearLayout.LayoutParams olp=new LinearLayout.LayoutParams(-1,dp(48));olp.setMargins(0,dp(16),0,0);box.addView(ok,olp);
+        dlg.setOnDismissListener(new android.content.DialogInterface.OnDismissListener(){
+            public void onDismiss(android.content.DialogInterface d){checkUpdates(false);}
+        });
+        dlg.show();
+        Window w=dlg.getWindow();if(w!=null){w.setBackgroundDrawable(new ColorDrawable(Color.TRANSPARENT));
+            w.setLayout((int)(getResources().getDisplayMetrics().widthPixels*0.92),-2);}
+        return true;
+    }
     void showReleaseNotes(){
         showDialog("Note di rilascio","Hoshizora • branch c",
-        "✦ v"+appVersion()+" — 01/01/2027\n• Nasce l’app Hoshizora tutta in Java.\n• Home hub con informazioni del Discord: membri online e membri totali aggiornati da Discord, senza token dentro l’app.\n• Checklist Arcani spostata nel menu laterale, con i 179 arcani, ricerca, filtri, copie, rango, importa ed esporta.\n• Sezioni clan Warframe, eventi e giveaway, video e social.\n• App separata dalla Checklist Arcani: può convivere con la branch b sul telefono.\n• A ogni apertura Hoshizora controlla GitHub Releases: se c’è una nuova versione appare un popup che chiede se vuoi aggiornare; se sei già aggiornato non appare nulla.\n• Versione Apple prevista più avanti.");
+        "✦ v"+appVersion()+" — 01/01/2027\n• Nasce l’app Hoshizora tutta in Java.\n• Home hub con informazioni del Discord: membri online e membri totali aggiornati da Discord, senza token dentro l’app.\n• Checklist Arcani spostata nel menu laterale, con i 179 arcani, ricerca, filtri, copie, rango, importa ed esporta.\n• Sezioni clan Warframe, eventi e giveaway, video e social.\n• App separata dalla Checklist Arcani: può convivere con la branch b sul telefono.\n• A ogni apertura Hoshizora controlla GitHub Releases: se c’è una nuova versione appare un popup che chiede se vuoi aggiornare; se sei già aggiornato non appare nulla.\n• Alla prima apertura dopo un aggiornamento, Hoshizora ti ringrazia con un popup dedicato.\n• Versione Apple prevista più avanti.");
     }
     @Override public void onBackPressed(){if(drawer!=null&&drawer.getVisibility()==View.VISIBLE){toggleDrawer(false);}else if(!currentSection.equals("home")){showSection("home");}else super.onBackPressed();}
     @Override protected void onCreate(Bundle saved){
         super.onCreate(saved); prefs=getSharedPreferences("checklist_arcani",MODE_PRIVATE);
+        hadExistingInstallData=!prefs.getAll().isEmpty();
         // Migrazione catalogo: le copie sono salvate per nome arcano nello stesso file,
         // quindi l'aggiornamento conserva tutti i dati; le voci rimosse restano orfane e ignorate.
         if(prefs.getInt("_catalog_version",0)<179){prefs.edit().putInt("_catalog_version",179).apply();}
@@ -685,6 +712,6 @@ public class MainActivity extends Activity {
         refresh();
         showSection("home");
         fetchDiscordCounts();
-        checkUpdates(false);
+        if(!maybeShowUpdateThanks())checkUpdates(false);
     }
 }
